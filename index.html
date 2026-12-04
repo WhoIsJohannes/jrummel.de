@@ -9,7 +9,7 @@
 <style>
 @font-face{font-family:Bricolage;src:url(bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Instrument;src:url(instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--bg:#0a0b0f;--panel:#12141b;--line:#262a36;--ink:#f1eee6;--soft:#a9adba;--blue:#5db4e6}
+:root{--bg:#0a0b0f;--panel:#12141b;--line:#262a36;--ink:#f1eee6;--soft:#a9adba;--blue:#5db4e6;--orange:#ef8444;--red:#f0574b;--gold:#f4d27a}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;color-scheme:dark}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.06rem/1.6 Instrument,system-ui,sans-serif}
@@ -37,9 +37,7 @@ h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.03em;line-height:1;font-wei
 a.card:hover{border-color:var(--c);transform:translateY(-3px)}
 .card::before{content:"";position:absolute;z-index:2;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,var(--c),transparent);background-size:50% 100%;background-repeat:no-repeat;animation:run 5s linear infinite;animation-delay:var(--d,0s)}
 @keyframes run{from{background-position:-100% 0}to{background-position:200% 0}}
-.pic{position:relative;isolation:isolate;overflow:hidden;background:#3d7fa6;aspect-ratio:16/9}
-.pic::after{content:"";position:absolute;inset:0;background:#3f86b3;mix-blend-mode:color;transition:opacity .4s;pointer-events:none}
-.card:hover .pic::after,.card:focus-visible .pic::after{opacity:0}
+.pic{position:relative;isolation:isolate;overflow:hidden;background:var(--c);aspect-ratio:16/9}
 .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 a.card:hover .pic img{transform:scale(1.035)}
 .txt{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -87,11 +85,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
         <div class="txt"><h3>Chanki</h3><p>Schachtraining aus deinen eigenen Partien: Chanki findet die Züge, die dich Partien kosten, und übt sie mit dir.</p><span class="go">chanki.app</span></div>
         <div class="pic"><img src="chanki.webp" alt="Eine Übung in Chanki: ein Schachbrett mit dem Zug d4"></div>
       </a>
-      <a class="card" style="--c:var(--blue);--d:-1.7s" href="https://lesemilo.de">
+      <a class="card" style="--c:var(--orange);--d:-1.7s" href="https://lesemilo.de">
         <div class="pic"><img src="milo.webp" alt="Der Fuchs Milo mit einer Maus und einem Lama auf dem Weg"></div>
         <div class="txt"><h3>Lesereise mit Milo</h3><p>Kinder lernen lesen, Laut für Laut, auf dem Weg zum Schloss.</p><span class="go">lesemilo.de</span></div>
       </a>
-      <a class="card" style="--c:var(--blue);--d:-3.4s" href="https://nullkraft.app">
+      <a class="card" style="--c:var(--red);--d:-3.4s" href="https://nullkraft.app">
         <div class="pic"><img src="nullkraft.webp" alt="Ein Muay-Thai-Kämpfer beim Kick, mit Tusche gemalt"></div>
         <div class="txt"><h3>Null Kraft</h3><p>Muay Thai allein trainieren. Der Coach im Ohr sagt jede Kombi an.</p><span class="go">nullkraft.app</span></div>
       </a>
@@ -100,7 +98,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   <section id="buecher">
     <h2>Bücher</h2>
     <div class="grid">
-      <div class="card b8" style="--c:var(--blue)">
+      <div class="card b8" style="--c:var(--gold)">
         <div class="pic"><img src="sterne.webp" alt="Sternkarte mit dem Großen Bären aus dem Buch"></div>
         <div class="txt"><h3>Das große Buch der Sternbilder</h3><p>Drei Bände über den Himmel bei uns: echte Sternkarten, die alten Sagen und das ganze Weltall.</p><span class="go">Erscheint bald</span></div>
       </div>
