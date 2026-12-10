@@ -101,7 +101,7 @@ def check_page(page, host=None, keyword=None, accept=()):
         problems.append(f"Status {page.status}")
     if host and page.host != host.lower():
         problems.append(f"endet auf {page.host} statt {host}")
-    if keyword and not problems and not contains(page, keyword):
+    if keyword and not problems and page.status < 400 and not contains(page, keyword):  # gesperrt: kein Inhalt
         problems.append(f"Stichwort »{keyword}« fehlt")
     return problems
 
