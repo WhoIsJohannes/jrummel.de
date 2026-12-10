@@ -1,0 +1,299 @@
+{
+ "_hinweis": "Erwartungen je Schlüssel aus links.json, gelesen von tools/check_links.py. url = das Ziel, für das sie gelten (ändert sich das Ziel in links.json, prüft das Skript nur noch, ob es antwortet). host = wo der Browser nach allen Umleitungen landet. keyword = Text, der auf der Seite stehen muss (Groß/klein zählt). extra = Zusatzprüfungen (keyword oder ein Datum, das höchstens max_age_days alt sein darf). accept_status = Statuscodes, die trotzdem als in Ordnung gelten (für Seiten, die Skripte aussperren).",
+ "s/andromeda": {
+  "url": "https://esahubble.org/images/heic2501a/zoomable/",
+  "host": "esahubble.org",
+  "keyword": "Andromeda"
+ },
+ "s/apollo-11": {
+  "url": "https://images.nasa.gov/details/Apollo_11_moonwalk_montage_720p",
+  "host": "images.nasa.gov",
+  "keyword": "Video Library",
+  "extra": [
+   {
+    "what": "NASA-Archiv",
+    "url": "https://images-api.nasa.gov/search?nasa_id=Apollo_11_moonwalk_montage_720p",
+    "keyword": "Apollo_11_moonwalk_montage_720p"
+   }
+  ]
+ },
+ "s/apollo-spuren": {
+  "url": "https://svs.gsfc.nasa.gov/10818/",
+  "host": "svs.gsfc.nasa.gov",
+  "keyword": "Apollo 12, 14, and 17"
+ },
+ "s/apophis": {
+  "url": "https://eyes.nasa.gov/apps/asteroids/#/99942_apophis",
+  "host": "eyes.nasa.gov",
+  "keyword": "Eyes on Asteroids"
+ },
+ "s/atom-bauen": {
+  "url": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_de.html",
+  "host": "phet.colorado.edu",
+  "keyword": "Baue ein Atom"
+ },
+ "s/atomuhr": {
+  "url": "https://uhr.ptb.de/",
+  "host": "uhr.ptb.de",
+  "keyword": "PTB Uhr"
+ },
+ "s/blitze": {
+  "url": "https://www.windy.com/-Weather-radar-radar?radar,49.5,10.0,5",
+  "host": "www.windy.com",
+  "keyword": "Windy"
+ },
+ "s/doppelspalt": {
+  "url": "https://phet.colorado.edu/sims/html/quantum-wave-interference/latest/quantum-wave-interference_de.html",
+  "host": "phet.colorado.edu",
+  "keyword": "Interferenz von Quantenwellen"
+ },
+ "s/ebbe-flut": {
+  "url": "https://pegelonline.wsv.de/webservices/zeitreihe/visualisierung?parameter=Wasserstand%20Rohdaten&pegeluuid=aad49293-242a-43ad-a8b1-e91d7792c4b2",
+  "host": "pegelonline.wsv.de",
+  "keyword": "CUXHAVEN"
+ },
+ "s/elt-webcam": {
+  "url": "https://elt.eso.org/about/webcams/",
+  "host": "elt.eso.org",
+  "keyword": "Armazones"
+ },
+ "s/erdbeben": {
+  "url": "https://geofon.gfz.de/eqexplorer/",
+  "host": "geofon.gfz.de",
+  "keyword": "Earthquake Explorer"
+ },
+ "s/erde-bei-nacht": {
+  "url": "https://worldview.earthdata.nasa.gov/?v=4,45,18,56&l=Reference_Labels_15m,Coastlines_15m,VIIRS_Black_Marble&t=2016-07-01",
+  "host": "worldview.earthdata.nasa.gov",
+  "keyword": "NASA Worldview"
+ },
+ "s/erde-dreht": {
+  "url": "https://epic.gsfc.nasa.gov/",
+  "host": "epic.gsfc.nasa.gov",
+  "keyword": "DSCOVR",
+  "extra": [
+   {
+    "what": "neueste Bilder",
+    "url": "https://epic.gsfc.nasa.gov/api/natural",
+    "date_pattern": "\"date\":\\s*\"(\\d{4}-\\d{2}-\\d{2})",
+    "max_age_days": 30
+   }
+  ]
+ },
+ "s/europa-clipper": {
+  "url": "https://eyes.nasa.gov/apps/solar-system/#/sc_europa_clipper",
+  "host": "eyes.nasa.gov",
+  "keyword": "Eyes on the Solar System"
+ },
+ "s/exoplaneten": {
+  "url": "https://eyes.nasa.gov/apps/exo/",
+  "host": "eyes.nasa.gov",
+  "keyword": "Eyes on Exoplanets"
+ },
+ "s/fast-lichtschnell": {
+  "url": "https://www.tempolimit-lichtgeschwindigkeit.de/aur/1",
+  "host": "www.tempolimit-lichtgeschwindigkeit.de",
+  "keyword": "Brandenburger Tor"
+ },
+ "s/feuerkugel-melden": {
+  "url": "https://fireball.imo.net/members/imo/report_intro",
+  "host": "fireball.imo.net",
+  "keyword": "Report a Fireball"
+ },
+ "s/globe-at-night": {
+  "url": "https://app.globeatnight.org/",
+  "host": "app.globeatnight.org",
+  "keyword": "Globe At Night"
+ },
+ "s/gravitationswellen-ton": {
+  "url": "https://commons.wikimedia.org/wiki/File:The_Sound_of_Two_Black_Holes_Colliding.webm?uselang=de",
+  "host": "commons.wikimedia.org",
+  "keyword": "Two Black Holes Colliding"
+ },
+ "s/helix-zoom": {
+  "url": "https://esawebb.org/images/weic2601a/zoomable/",
+  "host": "esawebb.org",
+  "keyword": "Helix Nebula"
+ },
+ "s/himmel": {
+  "url": "https://stellarium.com/sky/",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/ins-schwarze-loch": {
+  "url": "https://svs.gsfc.nasa.gov/14576/",
+  "host": "svs.gsfc.nasa.gov",
+  "keyword": "Black Hole Visualization"
+ },
+ "s/iss": {
+  "url": "https://www.astroviewer.net/iss/de/beobachtung.php",
+  "host": "www.astroviewer.net",
+  "keyword": "ISS Beobachtung"
+ },
+ "s/iss-jetzt": {
+  "url": "https://isstracker.spaceflight.esa.int/",
+  "host": "isstracker.spaceflight.esa.int",
+  "keyword": "ISS Tracker"
+ },
+ "s/jupitermonde": {
+  "url": "https://stellarium.com/sky/object/jupiter?fov=0.5",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/kepler-ellipse": {
+  "url": "https://phet.colorado.edu/sims/html/keplers-laws/latest/keplers-laws_de.html",
+  "host": "phet.colorado.edu",
+  "keyword": "Keplersche Gesetze"
+ },
+ "s/lama-am-himmel": {
+  "url": "https://stellarium.com/sky/?date=2027-06-05T03:30:00Z&lat=-13.53&lng=-71.97&az=180&alt=45&fov=110",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/mars-rover": {
+  "url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/",
+  "host": "mars.nasa.gov",
+  "keyword": "Perseverance"
+ },
+ "s/maya-buch": {
+  "url": "https://digital.slub-dresden.de/id280742827/49",
+  "host": "sachsen.digital",
+  "extra": [
+   {
+    "what": "Katalogeintrag",
+    "url": "https://digital.slub-dresden.de/oai/?verb=GetRecord&metadataPrefix=mets&identifier=oai:de:slub-dresden:db:id-280742827",
+    "keyword": "Codex Dresdensis"
+   }
+  ]
+ },
+ "s/milchstrasse": {
+  "url": "https://www.eso.org/public/germany/images/eso1242a/zoomable/",
+  "host": "www.eso.org",
+  "keyword": "VISTA-Gigapixelmosaik"
+ },
+ "s/mond-heute": {
+  "url": "https://science.nasa.gov/moon/daily-moon-guide/",
+  "host": "science.nasa.gov",
+  "keyword": "Daily Moon Guide"
+ },
+ "s/nebra": {
+  "url": "https://www.landesmuseum-vorgeschichte.de/himmelsscheibe-von-nebra",
+  "host": "www.landesmuseum-vorgeschichte.de",
+  "keyword": "Himmelsscheibe"
+ },
+ "s/newton-kanone": {
+  "url": "https://physics.weber.edu/schroeder/software/NewtonsCannon.html",
+  "host": "physics.weber.edu",
+  "keyword": "Newton's Cannon"
+ },
+ "s/orionnebel": {
+  "url": "https://www.eso.org/public/germany/images/eso1723a/zoomable/",
+  "host": "www.eso.org",
+  "keyword": "Orionnebel"
+ },
+ "s/perseus-zoom": {
+  "url": "https://sky.esa.int/esasky/?hips=PanSTARRS+DR1+color+(i%2C+r%2C+g)&euclid_image=perseus&hide_welcome=true&sci=false",
+  "host": "sky.esa.int",
+  "keyword": "ESASky"
+ },
+ "s/planeten-3d": {
+  "url": "https://eyes.nasa.gov/apps/solar-system/",
+  "host": "eyes.nasa.gov",
+  "keyword": "Eyes on the Solar System"
+ },
+ "s/polarlicht": {
+  "url": "https://www.spaceweather.gov/products/aurora-30-minute-forecast",
+  "host": "www.spaceweather.gov",
+  "keyword": "30 Minute Forecast"
+ },
+ "s/pulsar": {
+  "url": "https://www.jb.man.ac.uk/pulsar/Education/Sounds/",
+  "host": "www.jb.man.ac.uk",
+  "keyword": "Pulsar Sounds"
+ },
+ "s/ries-krater": {
+  "url": "https://www.dlr.de/de/blog/archiv/2025/die-dinos-hatten-kein-raumfahrtprogramm/der-einschlagskrater-des-noerdlinger-ries",
+  "host": "www.dlr.de",
+  "keyword": "Nördlinger Ries"
+ },
+ "s/schwarzes-loch": {
+  "url": "https://www.eso.org/public/germany/videos/eso1825e/",
+  "host": "www.eso.org",
+  "keyword": "eso1825e"
+ },
+ "s/sonne-heute": {
+  "url": "https://sdo.gsfc.nasa.gov/data/",
+  "host": "sdo.gsfc.nasa.gov",
+  "keyword": "Sun Now"
+ },
+ "s/sputnik": {
+  "url": "https://commons.wikimedia.org/wiki/File:Sputnik_-_Beep.mp3?uselang=de",
+  "host": "commons.wikimedia.org",
+  "keyword": "Sputnik"
+ },
+ "s/sternschnuppen-nacht": {
+  "url": "https://meteorshowers.seti.org/?date=2025-08-13",
+  "host": "meteorshowers.seti.org",
+  "keyword": "Meteor Shower Portal"
+ },
+ "s/suedhimmel": {
+  "url": "https://stellarium.com/sky/?lat=-23.27&lng=16.50&elev=1800&az=180&alt=30&fov=110",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/titan-landung": {
+  "url": "https://science.nasa.gov/resource/titan-touchdown/",
+  "host": "science.nasa.gov",
+  "keyword": "Titan Touchdown"
+ },
+ "s/unsichtbares-licht": {
+  "url": "https://chromoscope.net/?lang=de",
+  "host": "chromoscope.net",
+  "keyword": "Chromoscope"
+ },
+ "s/uranus-heute": {
+  "url": "https://stellarium.com/sky/object/uranus?fov=20",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/vesta-heute": {
+  "url": "https://stellarium.com/sky/object/vesta?fov=30",
+  "host": "stellarium.com",
+  "keyword": "Stellarium Web"
+ },
+ "s/voyager": {
+  "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/",
+  "host": "science.nasa.gov",
+  "keyword": "Where Are Voyager 1 and 2 Now"
+ },
+ "s/webb-bilder": {
+  "url": "https://esawebb.org/images/?&sort=-release_date",
+  "host": "esawebb.org",
+  "keyword": "ESA/Webb"
+ },
+ "s/wind": {
+  "url": "https://www.windy.com/-Wind-wind?wind,49.5,10.0,5",
+  "host": "www.windy.com",
+  "keyword": "Windy"
+ },
+ "s/wolken-heute": {
+  "url": "https://www.windy.com/-Clouds-clouds?clouds,49.5,10.0,5",
+  "host": "www.windy.com",
+  "keyword": "Windy"
+ },
+ "sterne/band-2": {
+  "url": "https://jrummel.de/sterne/#band-2",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/band-3": {
+  "url": "https://jrummel.de/sterne/#band-3",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/bewerten-1": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ }
+}
