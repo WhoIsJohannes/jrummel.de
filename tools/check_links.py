@@ -25,6 +25,10 @@ HEADERS = {  # ein gewöhnlicher Desktop-Browser, ohne Namen oder Kontakt
     "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
     "Accept-Encoding": "gzip, deflate",
 }
+# Wikimedia (Commons, Wikipedia) behandelt einen Browser-Kennzeichner, der sich wie ein Skript verhält, als Missbrauch
+# und antwortet Rechenzentren (GitHub) mit 429. Dort meldet sich der Check deshalb ehrlich als Werkzeug, ohne Namen.
+TOOL_AGENT = "QR-Link-Check/1.0 (monthly check that printed QR codes in a book still lead somewhere) Python-urllib"
+TOOL_HOSTS = ("wikimedia.org", "wikipedia.org", "wikidata.org")
 LIMIT = 4_000_000  # Bytes je Seite; reicht für jedes Stichwort, lädt aber keine Filme herunter
 
 
@@ -59,13 +63,15 @@ def _decode(resp, raw):
 def fetch(url, tries=3):
     """GET wie ein Browser, Umleitungen folgen. Wiederholt bei Netzfehlern, 429 und 5xx (nach 5 und 20 s)."""
     page = None
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    headers = dict(HEADERS, **({"User-Agent": TOOL_AGENT} if host.endswith(TOOL_HOSTS) else {}))
     for i in range(tries):
         if i:
             time.sleep(5 * i * i)
         opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
         try:
             try:
-                resp = opener.open(urllib.request.Request(url, headers=HEADERS), timeout=45)
+                resp = opener.open(urllib.request.Request(url, headers=headers), timeout=45)
             except urllib.error.HTTPError as e:
                 resp = e
             try:
