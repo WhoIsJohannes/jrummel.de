@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Das große Buch der Sternbilder · Johannes Rummel</title>
-<meta name="description" content="Drei Bände über den Himmel bei uns: echte Sternkarten, die alten Sagen und das ganze Weltall. Für Kinder ab 8 und die ganze Familie.">
+<meta name="description" content="Drei Bände über den Himmel bei uns: echte Sternkarten, die alten Sagen und das ganze Weltall. Für Kinder ab 8 und die ganze Familie. Band I erscheint voraussichtlich Ende Januar 2027, hier gibt es Bescheid.">
 <meta name="theme-color" content="#0a0b0f">
 <style>
 @font-face{font-family:Bricolage;src:url(../bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
@@ -21,10 +21,31 @@ h1,h2,h3{font-family:Bricolage,system-ui,sans-serif;margin:0;text-wrap:balance}
 nav{display:flex;gap:clamp(16px,3vw,32px);justify-content:space-between;padding-top:26px;font-weight:500}
 nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
 nav a:hover{border-color:currentColor}
+nav span{display:flex;gap:clamp(16px,3vw,32px)}
 .hero{padding-top:clamp(40px,8vw,88px)}
 .kick{margin:0 0 .7rem;font-weight:600;color:var(--gold)}
 h1{font-size:clamp(2.6rem,7.6vw,5.8rem);line-height:.95;letter-spacing:-.04em;font-weight:700}
 .lead{font-size:clamp(1.1rem,2vw,1.4rem);line-height:1.45;max-width:34em;margin:1.5rem 0 0;color:#d9d8d3}
+.wl{margin:clamp(28px,4vw,44px) 0 0;max-width:46em;padding:clamp(20px,3vw,30px) clamp(20px,3vw,32px);background:var(--panel);border:1px solid var(--line);border-radius:18px;position:relative;overflow:hidden;scroll-margin-top:24px}
+.wl::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--gold)}
+.wl h2{font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:-.025em;line-height:1.1}
+.wl p{margin:.7rem 0 0;color:var(--soft);text-wrap:pretty}
+.wl p.when{color:var(--ink)}
+.wl form{margin:1.1rem 0 0}
+.wl label{display:block;font-weight:600;margin:0 0 .4rem}
+.wl .field{display:flex;flex-wrap:wrap;gap:10px}
+.wl input[type=email]{flex:1 1 16em;min-width:0;font:inherit;font-size:1.05rem;color:var(--ink);background:var(--bg);border:1px solid #3a4050;border-radius:12px;padding:12px 14px}
+.wl input[type=email]::placeholder{color:#8a8f9c}
+.wl button{flex:0 0 auto;font:inherit;font-weight:650;font-size:1.05rem;color:#17140a;background:var(--gold);border:0;border-radius:12px;padding:12px 20px;cursor:pointer}
+.wl button:hover{background:#f8dd94}
+.wl ul{margin:1rem 0 0;padding:0 0 0 1.1em;color:var(--soft)}
+.wl li{margin:.25rem 0}
+.wl li b{color:var(--ink);font-weight:600}
+.wl .small{font-size:.92rem}
+.wl .ki{margin-top:1rem;padding-top:.9rem;border-top:1px solid var(--line);font-size:.92rem}
+.wl .ki b{color:var(--ink);font-weight:600}
+.card .go a{color:inherit}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:8px 22px}
 .map{margin:clamp(32px,5vw,56px) 0 0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#13284f}
 .map img{display:block;width:100%;height:auto}
 
@@ -50,12 +71,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </style>
 </head>
 <body>
-<div class="wrap"><nav><a href="../">Johannes Rummel</a><a href="#baende">Die drei Bände</a></nav></div>
+<div class="wrap"><nav><a href="../">Johannes Rummel</a><span><a href="#warteliste">Warteliste</a><a href="#baende">Die drei Bände</a></span></nav></div>
 <main class="wrap">
   <header class="hero">
     <p class="kick">Ein Buch von Johannes Rummel</p>
     <h1>Das große Buch der Sternbilder</h1>
     <p class="lead">Drei Bände über den Himmel bei uns: echte Sternkarten, die alten Sagen und das ganze Weltall. Für Kinder ab 8 und die ganze Familie.</p>
+    <section class="wl" id="warteliste" aria-labelledby="wl-h">
+      <h2 id="wl-h">Sag mir Bescheid, wenn Band I erscheint</h2>
+      <p class="when">Band I erscheint voraussichtlich Ende Januar 2027 bei Amazon. Band II und III folgen danach.</p>
+      <!-- BREVO-PLATZHALTER: Hier kommt das Anmeldeformular aus Brevo hinein (seine Aufgabe »Anmeldeformular bei Brevo
+           anlegen«). Bis dahin zeigt dieser Platzhalter nur, wie es aussehen wird. So nicht veröffentlichen:
+           python3 /home/johannes/kinderbuch-sterne/research/marketing/warteliste/tools/vorschau.py --live-check -->
+      <form class="wlform" action="#" data-platzhalter="brevo" onsubmit="return false">
+        <label for="wl-mail">E-Mail-Adresse</label>
+        <div class="field"><input id="wl-mail" type="email" name="EMAIL" autocomplete="email" placeholder="name@beispiel.de" required><button type="submit">Sag mir Bescheid</button></div>
+      </form>
+      <ul>
+        <li><b>Eine Mail,</b> sobald Band I bestellbar ist.</li>
+        <li><b>Danach höchstens eine Mail im Monat:</b> was gerade am Himmel zu sehen ist, mit der Seite im Buch, und Bescheid, wenn Band II und III erscheinen.</li>
+        <li><b>Abmelden</b> geht mit einem Klick in jeder Mail.</li>
+      </ul>
+      <p class="small">Nach dem Eintragen kommt eine Mail mit einem Link. Erst mit dem Klick darauf steht die Adresse auf der Liste. Sie dient nur diesen Mails und wird nicht weitergegeben. Die Mails verschickt Brevo, mehr dazu in der <a href="../datenschutz/">Datenschutzerklärung</a>. Die Liste ist für Erwachsene: Eltern, Großeltern, Paten und Lehrkräfte.</p>
+      <p class="ki"><b>So ist das Buch entstanden:</b> Texte, Bilder und Zeichnungen dieses Buches sind mit Hilfe von KI-Werkzeugen entstanden. Die Sternkarten, die Orte der Sterne am Himmel und die Zahlen sind aus Messdaten berechnet.</p>
+    </section>
     <div class="map"><img src="../sterne.webp" width="1454" height="761" alt="Sternkarte mit dem Großen Bären aus dem Buch"></div>
   </header>
 
@@ -67,7 +106,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
         <span class="band">Band I</span>
         <h3>Die hellsten Sterne und die wildesten Sagen</h3>
         <p>Die 21 bekanntesten Sternbilder, dazu Mond und Sonne.</p>
-        <span class="go">Erscheint bald</span>
+        <span class="go">Erscheint bald. <a href="#warteliste">Sag mir Bescheid</a></span>
       </article>
       <article class="card" id="band-2" style="--d:-1.7s">
         <span class="band">Band II</span>
@@ -89,5 +128,5 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
     </article>
   </section>
 </main>
-<footer><div class="wrap"><span>Galaxie in der Sternkarte: <a href="https://esahubble.org/images/heic0602a/">ESA/Hubble &amp; NASA, K. D. Kuntz u. a.</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></span><a href="../">Startseite</a></div></footer>
+<footer><div class="wrap"><span>Galaxie in der Sternkarte: <a href="https://esahubble.org/images/heic0602a/">ESA/Hubble &amp; NASA, K. D. Kuntz u. a.</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a></span><nav aria-label="Rechtliches"><a href="../impressum/">Impressum</a><a href="../datenschutz/">Datenschutz</a><a href="../">Startseite</a></nav></div></footer>
 </body></html>
