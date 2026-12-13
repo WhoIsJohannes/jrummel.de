@@ -31,13 +31,7 @@ h1{font-size:clamp(2.6rem,7.6vw,5.8rem);line-height:.95;letter-spacing:-.04em;fo
 .wl h2{font-size:clamp(1.5rem,3.2vw,2.1rem);letter-spacing:-.025em;line-height:1.1}
 .wl p{margin:.7rem 0 0;color:var(--soft);text-wrap:pretty}
 .wl p.when{color:var(--ink)}
-.wl form{margin:1.1rem 0 0}
-.wl label{display:block;font-weight:600;margin:0 0 .4rem}
-.wl .field{display:flex;flex-wrap:wrap;gap:10px}
-.wl input[type=email]{flex:1 1 16em;min-width:0;font:inherit;font-size:1.05rem;color:var(--ink);background:var(--bg);border:1px solid #3a4050;border-radius:12px;padding:12px 14px}
-.wl input[type=email]::placeholder{color:#8a8f9c}
-.wl button{flex:0 0 auto;font:inherit;font-weight:650;font-size:1.05rem;color:#17140a;background:var(--gold);border:0;border-radius:12px;padding:12px 20px;cursor:pointer}
-.wl button:hover{background:#f8dd94}
+.wl-brevo{display:block;width:100%;max-width:540px;height:clamp(630px,max(calc(1714px - 204.49vw),calc(1171px - 77.88vw)),1010px);margin:1.1rem 0 0;border:0;border-radius:12px;background:#eff2f7}
 .wl ul{margin:1rem 0 0;padding:0 0 0 1.1em;color:var(--soft)}
 .wl li{margin:.25rem 0}
 .wl li b{color:var(--ink);font-weight:600}
@@ -67,7 +61,7 @@ h3{font-size:1.55rem;letter-spacing:-.02em;line-height:1.15;font-weight:650}
 footer{font-size:.9rem;margin-top:clamp(56px,9vw,110px);border-top:1px solid var(--line);padding:28px 0 40px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 @media (max-width:820px){.grid{grid-template-columns:1fr}}
-@media (max-width:560px){nav .opt{display:none}.wl button{width:100%}}
+@media (max-width:560px){nav .opt{display:none}}
 nav a{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.card::before{animation:none;background-size:100% 100%}.card{transition:none}}
 </style>
@@ -82,13 +76,10 @@ nav a{white-space:nowrap}
     <section class="wl" id="warteliste" aria-labelledby="wl-h">
       <h2 id="wl-h">Sag mir Bescheid, wenn Band I erscheint</h2>
       <p class="when">Band I erscheint voraussichtlich Ende Januar 2027 bei Amazon. Band II und III folgen danach.</p>
-      <!-- BREVO-PLATZHALTER: Hier kommt das Anmeldeformular aus Brevo hinein (seine Aufgabe »Anmeldeformular bei Brevo
-           anlegen«). Bis dahin zeigt dieser Platzhalter nur, wie es aussehen wird. So nicht veröffentlichen:
-           python3 /home/johannes/kinderbuch-sterne/research/marketing/warteliste/tools/vorschau.py --live-check -->
-      <form class="wlform" action="#" data-platzhalter="brevo" onsubmit="return false">
-        <label for="wl-mail">E-Mail-Adresse</label>
-        <div class="field"><input id="wl-mail" type="email" name="EMAIL" autocomplete="email" placeholder="name@beispiel.de" required><button type="submit">Sag mir Bescheid</button></div>
-      </form>
+      <!-- Das Anmeldeformular von Brevo (Double Opt-in), Adresse genau wie von Brevo geliefert. Brevo meldet die Höhe
+           nicht, darum ist die Höhe von .wl-brevo gemessen. Ändert sich das Formular in Brevo, neu messen mit
+           research/marketing/warteliste/tools/brevo_hoehe.py im Buch-Repo. -->
+      <iframe class="wl-brevo" src="https://fff684a7.sibforms.com/v2/serve/MUIFAGMYLFyIOD8lXao5MHpXY-K131V-K2xljxvCcYGL2YpbCEcJBusrqJbLAntyz9N1l1hBVgnXRulIeowEkFkm3r4wiirAWkt_qWg8xPTl-ctsydkIOWw5KB-FrAMC7gc6m9CkEGJyS4zfpCHyldSoD4hCXPra8smkObrn0EeWgpryGEvqL_RlYGTnlQhUiLpgXlLY0X7Ot0p0rw==" title="Anmeldung zur Warteliste (Formular von Brevo)" width="540" height="630"></iframe>
       <ul>
         <li><b>Eine Mail,</b> sobald Band I bestellbar ist.</li>
         <li><b>Danach höchstens eine Mail im Monat:</b> was gerade am Himmel zu sehen ist, mit der Seite im Buch, und Bescheid, wenn Band II und III erscheinen.</li>

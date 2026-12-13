@@ -10,7 +10,10 @@ Codes (`sterne/band-2`, `sterne/band-3`, `sterne/bewerten-1`) auf diese Seite. S
 Ziel in `links.json`.
 
 Auf `sterne/` steht die Warteliste »Sag mir Bescheid, wenn Band I erscheint«. Das Formular kommt von Brevo, die
-Bestätigungsmail führt nach `sterne/danke/`. `impressum/` und `datenschutz/` sind ebenfalls von Hand geschrieben und von
+Bestätigungsmail führt nach `sterne/danke/`. Das Formular ist als iframe eingebettet, und Brevo meldet seine Höhe nicht.
+Darum hat `.wl-brevo` in `sterne/index.html` eine feste, je Bildschirmbreite gemessene Höhe. Ändert sich das Formular in
+Brevo (Texte, Felder, Farben), muss sie neu gemessen werden, mit `research/marketing/warteliste/tools/brevo_hoehe.py` im
+Buch-Repo. `impressum/` und `datenschutz/` sind ebenfalls von Hand geschrieben und von
 jeder Seite verlinkt. Keiner dieser Pfade darf ein Schlüssel in `links.json` werden. Ändert sich etwas am Versand (anderer
 Dienst, Messung von Öffnungen an oder aus, neue Adresse), muss die Datenschutzerklärung mitgehen.
 
