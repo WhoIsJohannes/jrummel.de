@@ -1,0 +1,212 @@
+{
+ "_hinweis": "Die Aufnahmen neben den Seiten sterne/hoeren/<name>/<name>.mp3, geholt von tools/hoeren.py --aufnahmen (Quelle: hoer/aufnahmen/<name>.mp3 im Buch-Repo). sekunden = Länge, kopiert = Byte für Byte wie die Quelle.",
+ "aufnahmen": {
+  "and": {
+   "datei": "sterne/hoeren/and/and.mp3",
+   "quelle": "and.mp3",
+   "quelle_sha256": "fd845f1266d057bd358cfbc5b08c72fc9e7f70d7534b87f09543e880586edca1",
+   "sha256": "fd845f1266d057bd358cfbc5b08c72fc9e7f70d7534b87f09543e880586edca1",
+   "bytes": 5187174,
+   "sekunden": 648.33,
+   "kopiert": true
+  },
+  "aql": {
+   "datei": "sterne/hoeren/aql/aql.mp3",
+   "quelle": "aql.mp3",
+   "quelle_sha256": "383de4fa544b935433329f9a9a7013fcba74810137db112a7492cc64de62466f",
+   "sha256": "383de4fa544b935433329f9a9a7013fcba74810137db112a7492cc64de62466f",
+   "bytes": 2300329,
+   "sekunden": 287.48,
+   "kopiert": true
+  },
+  "aur": {
+   "datei": "sterne/hoeren/aur/aur.mp3",
+   "quelle": "aur.mp3",
+   "quelle_sha256": "56885ce48162fc18f9d281976dedb83ab3c02ea872a41d70092f1392a9641fb2",
+   "sha256": "56885ce48162fc18f9d281976dedb83ab3c02ea872a41d70092f1392a9641fb2",
+   "bytes": 2458150,
+   "sekunden": 307.2,
+   "kopiert": true
+  },
+  "boo": {
+   "datei": "sterne/hoeren/boo/boo.mp3",
+   "quelle": "boo.mp3",
+   "quelle_sha256": "36fcd42056f31fa6cd90e0dbc9a9cfceef0ec93c73a0529cdf5a5120f2c3d773",
+   "sha256": "36fcd42056f31fa6cd90e0dbc9a9cfceef0ec93c73a0529cdf5a5120f2c3d773",
+   "bytes": 2784339,
+   "sekunden": 347.98,
+   "kopiert": true
+  },
+  "cas": {
+   "datei": "sterne/hoeren/cas/cas.mp3",
+   "quelle": "cas.mp3",
+   "quelle_sha256": "dda6341022c18152f702355c2df4e0e63ba7d3f88e840b36ae36eb855e9cdc5c",
+   "sha256": "dda6341022c18152f702355c2df4e0e63ba7d3f88e840b36ae36eb855e9cdc5c",
+   "bytes": 5783425,
+   "sekunden": 722.86,
+   "kopiert": true
+  },
+  "cep": {
+   "datei": "sterne/hoeren/cep/cep.mp3",
+   "quelle": "cep.mp3",
+   "quelle_sha256": "9ee3564f684b3c5e38e4485ed41209cbb2c702e87ed0e11f53ebed6094ae454a",
+   "sha256": "9ee3564f684b3c5e38e4485ed41209cbb2c702e87ed0e11f53ebed6094ae454a",
+   "bytes": 2480918,
+   "sekunden": 310.05,
+   "kopiert": true
+  },
+  "cma": {
+   "datei": "sterne/hoeren/cma/cma.mp3",
+   "quelle": "cma.mp3",
+   "quelle_sha256": "9507613597db725a1321b481ee83e07d4ef8161eadd344ba1b985d7115911b0c",
+   "sha256": "9507613597db725a1321b481ee83e07d4ef8161eadd344ba1b985d7115911b0c",
+   "bytes": 1921873,
+   "sekunden": 240.17,
+   "kopiert": true
+  },
+  "cyg": {
+   "datei": "sterne/hoeren/cyg/cyg.mp3",
+   "quelle": "cyg.mp3",
+   "quelle_sha256": "5ffef707610a791795b1eef966c4de3822f601a9731b7ef723c5d6b72db91cff",
+   "sha256": "5ffef707610a791795b1eef966c4de3822f601a9731b7ef723c5d6b72db91cff",
+   "bytes": 3924933,
+   "sekunden": 490.55,
+   "kopiert": true
+  },
+  "gem": {
+   "datei": "sterne/hoeren/gem/gem.mp3",
+   "quelle": "gem.mp3",
+   "quelle_sha256": "a626ecbd68cb3b5bb4cffb26bfba7a795cc1abe09c54b828be79c973e2f2c8f1",
+   "sha256": "a626ecbd68cb3b5bb4cffb26bfba7a795cc1abe09c54b828be79c973e2f2c8f1",
+   "bytes": 3118065,
+   "sekunden": 389.69,
+   "kopiert": true
+  },
+  "her": {
+   "datei": "sterne/hoeren/her/her.mp3",
+   "quelle": "her.mp3",
+   "quelle_sha256": "016353dec27c20c423fd51cd41726c1ac954e302f41f16028fd2fd68912a356c",
+   "sha256": "016353dec27c20c423fd51cd41726c1ac954e302f41f16028fd2fd68912a356c",
+   "bytes": 6005958,
+   "sekunden": 750.68,
+   "kopiert": true
+  },
+  "leo": {
+   "datei": "sterne/hoeren/leo/leo.mp3",
+   "quelle": "leo.mp3",
+   "quelle_sha256": "eb8681c41c9b968725fca2c422f7449ee5b7347568d2f7072d8fe821a0f93c40",
+   "sha256": "eb8681c41c9b968725fca2c422f7449ee5b7347568d2f7072d8fe821a0f93c40",
+   "bytes": 3876265,
+   "sekunden": 484.47,
+   "kopiert": true
+  },
+  "lyr": {
+   "datei": "sterne/hoeren/lyr/lyr.mp3",
+   "quelle": "lyr.mp3",
+   "quelle_sha256": "b968cfd730f386d36e6bb859602a7bb4c5dd12f17e0eb6002f8f21ac08924574",
+   "sha256": "b968cfd730f386d36e6bb859602a7bb4c5dd12f17e0eb6002f8f21ac08924574",
+   "bytes": 4302983,
+   "sekunden": 537.81,
+   "kopiert": true
+  },
+  "mond": {
+   "datei": "sterne/hoeren/mond/mond.mp3",
+   "quelle": "mond.mp3",
+   "quelle_sha256": "4d4dff115a0520d5695c2ef99bc866386fc9c58648006ea045f2fc062888afa5",
+   "sha256": "4d4dff115a0520d5695c2ef99bc866386fc9c58648006ea045f2fc062888afa5",
+   "bytes": 3482736,
+   "sekunden": 435.28,
+   "kopiert": true
+  },
+  "ori": {
+   "datei": "sterne/hoeren/ori/ori.mp3",
+   "quelle": "ori.mp3",
+   "quelle_sha256": "bc821182be8191cc4990127540465307ddfcf663c9418ffe829551320f58f241",
+   "sha256": "bc821182be8191cc4990127540465307ddfcf663c9418ffe829551320f58f241",
+   "bytes": 3268738,
+   "sekunden": 408.53,
+   "kopiert": true
+  },
+  "peg": {
+   "datei": "sterne/hoeren/peg/peg.mp3",
+   "quelle": "peg.mp3",
+   "quelle_sha256": "3577b5124feedc146c6c729a7442b4c7a80fb402f39830d9fe418dc3ed7cf2a9",
+   "sha256": "3577b5124feedc146c6c729a7442b4c7a80fb402f39830d9fe418dc3ed7cf2a9",
+   "bytes": 3858068,
+   "sekunden": 482.19,
+   "kopiert": true
+  },
+  "per": {
+   "datei": "sterne/hoeren/per/per.mp3",
+   "quelle": "per.mp3",
+   "quelle_sha256": "5c15d4c8e5c772769c2e5f19f520b0fb9592fa6554d443d261c897d224598005",
+   "sha256": "5c15d4c8e5c772769c2e5f19f520b0fb9592fa6554d443d261c897d224598005",
+   "bytes": 5097316,
+   "sekunden": 637.1,
+   "kopiert": true
+  },
+  "prolog": {
+   "datei": "sterne/hoeren/prolog/prolog.mp3",
+   "quelle": "prolog.mp3",
+   "quelle_sha256": "96102e97a1584c41aaf57a8c42478618ead914307fadb047003baed2b77e6109",
+   "sha256": "96102e97a1584c41aaf57a8c42478618ead914307fadb047003baed2b77e6109",
+   "bytes": 7350734,
+   "sekunden": 918.78,
+   "kopiert": true
+  },
+  "sco": {
+   "datei": "sterne/hoeren/sco/sco.mp3",
+   "quelle": "sco.mp3",
+   "quelle_sha256": "6be7c9c6e7fc94bee292debbb7cd8975299b3141e636f8af1c515a10b79014b4",
+   "sha256": "6be7c9c6e7fc94bee292debbb7cd8975299b3141e636f8af1c515a10b79014b4",
+   "bytes": 2870210,
+   "sekunden": 358.71,
+   "kopiert": true
+  },
+  "sgr": {
+   "datei": "sterne/hoeren/sgr/sgr.mp3",
+   "quelle": "sgr.mp3",
+   "quelle_sha256": "86e6e21a9add3b261b4dd8d1c5916052affad6a2904666586346c8c327fd7d9b",
+   "sha256": "86e6e21a9add3b261b4dd8d1c5916052affad6a2904666586346c8c327fd7d9b",
+   "bytes": 2711402,
+   "sekunden": 338.86,
+   "kopiert": true
+  },
+  "tau": {
+   "datei": "sterne/hoeren/tau/tau.mp3",
+   "quelle": "tau.mp3",
+   "quelle_sha256": "cd202e9d7b386ca30a757ed456860312aa1795bed697a5930cd576b82466366a",
+   "sha256": "cd202e9d7b386ca30a757ed456860312aa1795bed697a5930cd576b82466366a",
+   "bytes": 3630091,
+   "sekunden": 453.69,
+   "kopiert": true
+  },
+  "uma": {
+   "datei": "sterne/hoeren/uma/uma.mp3",
+   "quelle": "uma.mp3",
+   "quelle_sha256": "358eeec8a36697790717d24f5478efd901548131fbb515b2b113cf9811507ddc",
+   "sha256": "358eeec8a36697790717d24f5478efd901548131fbb515b2b113cf9811507ddc",
+   "bytes": 7979790,
+   "sekunden": 997.41,
+   "kopiert": true
+  },
+  "umi": {
+   "datei": "sterne/hoeren/umi/umi.mp3",
+   "quelle": "umi.mp3",
+   "quelle_sha256": "1a20ad8dcb103d4218dee027afe59aebf21cc572c84331504e0015cae1e3b8ef",
+   "sha256": "1a20ad8dcb103d4218dee027afe59aebf21cc572c84331504e0015cae1e3b8ef",
+   "bytes": 4105294,
+   "sekunden": 513.1,
+   "kopiert": true
+  },
+  "vir": {
+   "datei": "sterne/hoeren/vir/vir.mp3",
+   "quelle": "vir.mp3",
+   "quelle_sha256": "d2a17b8c964fbfc54ecd8e2901bca3efcdc98d1393322969d989fb25f6ed82b1",
+   "sha256": "d2a17b8c964fbfc54ecd8e2901bca3efcdc98d1393322969d989fb25f6ed82b1",
+   "bytes": 2242258,
+   "sekunden": 280.22,
+   "kopiert": true
+  }
+ }
+}

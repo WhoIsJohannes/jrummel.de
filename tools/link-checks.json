@@ -115,6 +115,291 @@
   "host": "stellarium.com",
   "keyword": "Stellarium Web"
  },
+ "s/hoer-and": {
+  "url": "https://jrummel.de/sterne/hoeren/and/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-ant": {
+  "url": "https://jrummel.de/sterne/hoeren/ant/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-aql": {
+  "url": "https://jrummel.de/sterne/hoeren/aql/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-aqr": {
+  "url": "https://jrummel.de/sterne/hoeren/aqr/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-ari": {
+  "url": "https://jrummel.de/sterne/hoeren/ari/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-aur": {
+  "url": "https://jrummel.de/sterne/hoeren/aur/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-boo": {
+  "url": "https://jrummel.de/sterne/hoeren/boo/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-cam": {
+  "url": "https://jrummel.de/sterne/hoeren/cam/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cap": {
+  "url": "https://jrummel.de/sterne/hoeren/cap/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cas": {
+  "url": "https://jrummel.de/sterne/hoeren/cas/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-cen": {
+  "url": "https://jrummel.de/sterne/hoeren/cen/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cep": {
+  "url": "https://jrummel.de/sterne/hoeren/cep/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-cet": {
+  "url": "https://jrummel.de/sterne/hoeren/cet/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cma": {
+  "url": "https://jrummel.de/sterne/hoeren/cma/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-cnc": {
+  "url": "https://jrummel.de/sterne/hoeren/cnc/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-com": {
+  "url": "https://jrummel.de/sterne/hoeren/com/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cra": {
+  "url": "https://jrummel.de/sterne/hoeren/cra/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-crb": {
+  "url": "https://jrummel.de/sterne/hoeren/crb/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-crv": {
+  "url": "https://jrummel.de/sterne/hoeren/crv/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cvn": {
+  "url": "https://jrummel.de/sterne/hoeren/cvn/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-cyg": {
+  "url": "https://jrummel.de/sterne/hoeren/cyg/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-del": {
+  "url": "https://jrummel.de/sterne/hoeren/del/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-dra": {
+  "url": "https://jrummel.de/sterne/hoeren/dra/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-equ": {
+  "url": "https://jrummel.de/sterne/hoeren/equ/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-eri": {
+  "url": "https://jrummel.de/sterne/hoeren/eri/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-for": {
+  "url": "https://jrummel.de/sterne/hoeren/for/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-gem": {
+  "url": "https://jrummel.de/sterne/hoeren/gem/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-gru": {
+  "url": "https://jrummel.de/sterne/hoeren/gru/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-her": {
+  "url": "https://jrummel.de/sterne/hoeren/her/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-hya": {
+  "url": "https://jrummel.de/sterne/hoeren/hya/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-lac": {
+  "url": "https://jrummel.de/sterne/hoeren/lac/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-leo": {
+  "url": "https://jrummel.de/sterne/hoeren/leo/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-lep": {
+  "url": "https://jrummel.de/sterne/hoeren/lep/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-lib": {
+  "url": "https://jrummel.de/sterne/hoeren/lib/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-lmi": {
+  "url": "https://jrummel.de/sterne/hoeren/lmi/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-lyr": {
+  "url": "https://jrummel.de/sterne/hoeren/lyr/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-mon": {
+  "url": "https://jrummel.de/sterne/hoeren/mon/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-mond": {
+  "url": "https://jrummel.de/sterne/hoeren/mond/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-oph": {
+  "url": "https://jrummel.de/sterne/hoeren/oph/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-ori": {
+  "url": "https://jrummel.de/sterne/hoeren/ori/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-peg": {
+  "url": "https://jrummel.de/sterne/hoeren/peg/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-per": {
+  "url": "https://jrummel.de/sterne/hoeren/per/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-prolog": {
+  "url": "https://jrummel.de/sterne/hoeren/prolog/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-psa": {
+  "url": "https://jrummel.de/sterne/hoeren/psa/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-psc": {
+  "url": "https://jrummel.de/sterne/hoeren/psc/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-pup": {
+  "url": "https://jrummel.de/sterne/hoeren/pup/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-sco": {
+  "url": "https://jrummel.de/sterne/hoeren/sco/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-sct": {
+  "url": "https://jrummel.de/sterne/hoeren/sct/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-sge": {
+  "url": "https://jrummel.de/sterne/hoeren/sge/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-sgr": {
+  "url": "https://jrummel.de/sterne/hoeren/sgr/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-sued": {
+  "url": "https://jrummel.de/sterne/hoeren/sued/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-sxt": {
+  "url": "https://jrummel.de/sterne/hoeren/sxt/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
+ "s/hoer-tau": {
+  "url": "https://jrummel.de/sterne/hoeren/tau/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-uma": {
+  "url": "https://jrummel.de/sterne/hoeren/uma/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-umi": {
+  "url": "https://jrummel.de/sterne/hoeren/umi/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-vir": {
+  "url": "https://jrummel.de/sterne/hoeren/vir/",
+  "host": "jrummel.de",
+  "keyword": "Gelesen mit einer KI-Stimme"
+ },
+ "s/hoer-vul": {
+  "url": "https://jrummel.de/sterne/hoeren/vul/",
+  "host": "jrummel.de",
+  "keyword": "bald zum Anhören"
+ },
  "s/ins-loch": {
   "url": "https://svs.gsfc.nasa.gov/14576/",
   "host": "svs.gsfc.nasa.gov",
