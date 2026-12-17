@@ -158,10 +158,11 @@
    "datei": "sterne/hoeren/sco/sco.mp3",
    "quelle": "sco.mp3",
    "quelle_sha256": "6be7c9c6e7fc94bee292debbb7cd8975299b3141e636f8af1c515a10b79014b4",
-   "sha256": "6be7c9c6e7fc94bee292debbb7cd8975299b3141e636f8af1c515a10b79014b4",
-   "bytes": 2870210,
-   "sekunden": 358.71,
-   "kopiert": true
+   "sha256": "077f876f554320828d794ee24e0ae9fee300b0785933b140826e394ee5ad3a4b",
+   "bytes": 2850984,
+   "sekunden": 356.31,
+   "kopiert": false,
+   "schnitt": "Website-Fassung (17. Dez. 2026, Frage skorpion-waage-17): der Satz »Davon erzählt die nächste Geschichte.« ist aus der Aufnahme geschnitten, sonst dieselbe Aufnahme. Die Quelle hoer/aufnahmen/sco.mp3 und Spotify bleiben unverändert."
   },
   "sgr": {
    "datei": "sterne/hoeren/sgr/sgr.mp3",

@@ -72,8 +72,8 @@ footer .ki{margin-right:auto}
 <audio src="sco.mp3" preload="metadata" controls></audio>
 <div class="ui" hidden>
 <button class="play" type="button" aria-label="Abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
-<input class="seek" type="range" min="0" max="359" step="1" value="0" aria-label="Stelle in der Geschichte">
-<div class="zeit"><span class="cur">0:00</span><span class="dur">5:58</span></div>
+<input class="seek" type="range" min="0" max="357" step="1" value="0" aria-label="Stelle in der Geschichte">
+<div class="zeit"><span class="cur">0:00</span><span class="dur">5:56</span></div>
 <div class="spr"><button type="button" data-s="-15" aria-label="15 Sekunden zurück">15 s zurück</button><button type="button" data-s="15" aria-label="15 Sekunden vor">15 s vor</button></div>
 </div>
 <p class="merk" hidden>Du warst zuletzt bei <span></span>. <button type="button">Von vorn</button></p>
@@ -86,7 +86,7 @@ footer .ki{margin-right:auto}
 <footer><div class="wrap"><span class="ki">Gelesen mit einer KI-Stimme.</span><a href="../../../impressum/">Impressum</a><a href="../../../datenschutz/">Datenschutz</a><a href="../../../">Startseite</a></div></footer>
 <script>
 (function(){
-var C={"name": "sco", "dauer": 358.71, "titel": "Der Skorpion", "album": "Das große Buch der Sternbilder · Band I", "bild": "../../../sterne.webp", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z\"/><\/svg>", "pause": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><rect x=\"13.8\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><\/svg>"},a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
+var C={"name": "sco", "dauer": 356.31, "titel": "Der Skorpion", "album": "Das große Buch der Sternbilder · Band I", "bild": "../../../sterne.webp", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z\"/><\/svg>", "pause": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><rect x=\"13.8\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><\/svg>"},a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
 seek=ui.querySelector('.seek'),cur=ui.querySelector('.cur'),dur=ui.querySelector('.dur'),merk=document.querySelector('.merk'),
 fehler=document.querySelector('.fehler'),start=0,letzte=-9,ziehen=false,KEY='hoeren-'+C.name;
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
