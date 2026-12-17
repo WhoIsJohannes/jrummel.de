@@ -4,456 +4,342 @@
   {
    "key": "hoer-prolog",
    "path": "sterne/hoeren/prolog",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Prolog",
    "title": "Der Projektor"
   },
   {
    "key": "hoer-uma",
    "path": "sterne/hoeren/uma",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Großer Bär",
    "title": "Die Bärin am Himmel"
   },
   {
    "key": "hoer-umi",
    "path": "sterne/hoeren/umi",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Kleiner Bär",
    "title": "Die Ammen des kleinen Zeus"
   },
   {
    "key": "hoer-cas",
    "path": "sterne/hoeren/cas",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Kassiopeia",
    "title": "Die Königin, die prahlte"
   },
   {
    "key": "hoer-cep",
    "path": "sterne/hoeren/cep",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Kepheus",
    "title": "Der König von Äthiopien"
   },
   {
    "key": "hoer-leo",
    "path": "sterne/hoeren/leo",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Löwe",
    "title": "Der Löwe von Nemea"
   },
   {
    "key": "hoer-vir",
    "path": "sterne/hoeren/vir",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Jungfrau",
    "title": "Die Göttin, die ging"
   },
   {
    "key": "hoer-boo",
    "path": "sterne/hoeren/boo",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Bärenhüter",
    "title": "Der Bärenhüter"
   },
   {
    "key": "hoer-sco",
    "path": "sterne/hoeren/sco",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Skorpion",
    "title": "Der Skorpion"
   },
   {
    "key": "hoer-sgr",
    "path": "sterne/hoeren/sgr",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Schütze",
    "title": "Krotos, der Freund der Musen"
   },
   {
    "key": "hoer-aql",
    "path": "sterne/hoeren/aql",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Adler",
    "title": "Der Adler des Zeus"
   },
   {
    "key": "hoer-lyr",
    "path": "sterne/hoeren/lyr",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Leier",
    "title": "Die Leier des Orpheus"
   },
   {
    "key": "hoer-cyg",
    "path": "sterne/hoeren/cyg",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Schwan",
    "title": "Kyknos am Fluss"
   },
   {
    "key": "hoer-her",
    "path": "sterne/hoeren/her",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Herkules",
    "title": "Der Kniende: Herakles"
   },
   {
    "key": "hoer-peg",
    "path": "sterne/hoeren/peg",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Pegasus",
    "title": "Pegasus und Bellerophon"
   },
   {
    "key": "hoer-per",
    "path": "sterne/hoeren/per",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Perseus",
    "title": "Perseus und die Medusa"
   },
   {
    "key": "hoer-and",
    "path": "sterne/hoeren/and",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Andromeda",
    "title": "Andromeda am Felsen"
   },
   {
    "key": "hoer-aur",
    "path": "sterne/hoeren/aur",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Fuhrmann",
    "title": "Die Ziege, die Zeus fütterte"
   },
   {
    "key": "hoer-tau",
    "path": "sterne/hoeren/tau",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Stier",
    "title": "Der Stier, die Plejaden und die Regensterne"
   },
   {
    "key": "hoer-gem",
    "path": "sterne/hoeren/gem",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Zwillinge",
    "title": "Kastor und Pollux"
   },
   {
    "key": "hoer-ori",
    "path": "sterne/hoeren/ori",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Orion",
    "title": "Orion, der Riese"
   },
   {
    "key": "hoer-cma",
    "path": "sterne/hoeren/cma",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Großer Hund",
    "title": "Der Hund, der alles fing"
   },
   {
    "key": "hoer-mond",
    "path": "sterne/hoeren/mond",
-   "band": "I",
-   "band_title": "Die hellsten Sterne und die wildesten Sagen",
    "kicker": "Mond",
    "title": "Wer den Mond taufte"
   },
   {
    "key": "hoer-dra",
    "path": "sterne/hoeren/dra",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Drache",
    "title": "Der Drache und die goldenen Äpfel"
   },
   {
    "key": "hoer-hya",
    "path": "sterne/hoeren/hya",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Wasserschlange",
    "title": "Die Wasserschlange"
   },
   {
    "key": "hoer-cnc",
    "path": "sterne/hoeren/cnc",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Krebs",
    "title": "Der Krebs und die Esel"
   },
   {
    "key": "hoer-com",
    "path": "sterne/hoeren/com",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Haar der Berenike",
    "title": "Das Haar der Königin Berenike"
   },
   {
    "key": "hoer-crv",
    "path": "sterne/hoeren/crv",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Rabe und Becher",
    "title": "Der Rabe, der log"
   },
   {
    "key": "hoer-cen",
    "path": "sterne/hoeren/cen",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Zentaur und Wolf",
    "title": "Chiron, der weise Lehrer"
   },
   {
    "key": "hoer-crb",
    "path": "sterne/hoeren/crb",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Nördliche Krone",
    "title": "Die Nördliche Krone"
   },
   {
    "key": "hoer-oph",
    "path": "sterne/hoeren/oph",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Schlangenträger",
    "title": "Der Arzt mit der Schlange"
   },
   {
    "key": "hoer-lib",
    "path": "sterne/hoeren/lib",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Waage",
    "title": "Die Scheren des Skorpions"
   },
   {
    "key": "hoer-cra",
    "path": "sterne/hoeren/cra",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Südliche Krone",
    "title": "Der Kranz des Schützen"
   },
   {
    "key": "hoer-sge",
    "path": "sterne/hoeren/sge",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Pfeil",
    "title": "Der Pfeil, der Prometheus befreite"
   },
   {
    "key": "hoer-vul",
    "path": "sterne/hoeren/vul",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Fuchs",
    "title": "Der Fuchs mit der Gans"
   },
   {
    "key": "hoer-del",
    "path": "sterne/hoeren/del",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Delphin",
    "title": "Der Delfin, der Arion rettete"
   },
   {
    "key": "hoer-equ",
    "path": "sterne/hoeren/equ",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Füllen",
    "title": "Das Füllen ohne Geschichte"
   },
   {
    "key": "hoer-psa",
    "path": "sterne/hoeren/psa",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Südlicher Fisch und Mikroskop",
    "title": "Der große Fisch im Süden und Lacaille am Kap"
   },
   {
    "key": "hoer-cap",
    "path": "sterne/hoeren/cap",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Steinbock",
    "title": "Pan springt in den Fluss"
   },
   {
    "key": "hoer-aqr",
    "path": "sterne/hoeren/aqr",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Wassermann",
    "title": "Ganymed schenkt ein"
   },
   {
    "key": "hoer-psc",
    "path": "sterne/hoeren/psc",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Fische",
    "title": "Zwei Fische mit einem Band"
   },
   {
    "key": "hoer-ari",
    "path": "sterne/hoeren/ari",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Widder und Dreieck",
    "title": "Der Widder mit dem goldenen Fell und das Dreieck als Wegweiser"
   },
   {
    "key": "hoer-cet",
    "path": "sterne/hoeren/cet",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Walfisch",
    "title": "Das Ungeheuer aus dem Meer"
   },
   {
    "key": "hoer-eri",
    "path": "sterne/hoeren/eri",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Eridanus",
    "title": "Phaethons Fahrt"
   },
   {
    "key": "hoer-lep",
    "path": "sterne/hoeren/lep",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Hase und Grabstichel",
    "title": "Zu viele Hasen auf Leros und der Grabstichel"
   },
   {
    "key": "hoer-pup",
    "path": "sterne/hoeren/pup",
-   "band": "II",
-   "band_title": "Die ältesten Bilder und die verrücktesten Ideen",
    "kicker": "Achterdeck und Taube",
    "title": "Die Argo, das Schiff der Helden, und die Taube mit dem Zweig"
   },
   {
    "key": "hoer-cam",
    "path": "sterne/hoeren/cam",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Giraffe",
    "title": "Ein Kamel mit Leopardenflecken"
   },
   {
    "key": "hoer-lmi",
    "path": "sterne/hoeren/lmi",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Kleiner Löwe und Luchs",
    "title": "Der Stern ohne Buchstaben und die Luchsaugen"
   },
   {
    "key": "hoer-cvn",
    "path": "sterne/hoeren/cvn",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Jagdhunde",
    "title": "Ein Lesefehler und zwei Hunde"
   },
   {
    "key": "hoer-sxt",
    "path": "sterne/hoeren/sxt",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Sextant",
    "title": "Das verbrannte Messgerät"
   },
   {
    "key": "hoer-ant",
    "path": "sterne/hoeren/ant",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Luftpumpe und Kompass",
    "title": "Die Luftpumpe und der Kompass"
   },
   {
    "key": "hoer-sct",
    "path": "sterne/hoeren/sct",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Schild",
    "title": "Hevelius, der Brand und der Schild"
   },
   {
    "key": "hoer-sued",
    "path": "sterne/hoeren/sued",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Der ferne Süden",
    "title": "Schiffe fahren nach Süden"
   },
   {
    "key": "hoer-gru",
    "path": "sterne/hoeren/gru",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Kranich und Bildhauer",
    "title": "Keyser und de Houtman auf dem Weg nach Ostindien und die Werkstatt des Bildhauers"
   },
   {
    "key": "hoer-for",
    "path": "sterne/hoeren/for",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Chemischer Ofen",
    "title": "Was kocht da?"
   },
   {
    "key": "hoer-lac",
    "path": "sterne/hoeren/lac",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Eidechse",
    "title": "Die Eidechse zwischen den Felsen"
   },
   {
    "key": "hoer-mon",
    "path": "sterne/hoeren/mon",
-   "band": "III",
-   "band_title": "Die fernsten Welten und die größten Fragen",
    "kicker": "Einhorn und Kleiner Hund",
    "title": "Das Einhorn auf dem Globus und der kleine Hund"
   }

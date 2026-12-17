@@ -5,14 +5,15 @@ Weiterleitungen für die QR-Codes in den Büchern von Johannes Rummel. Ein gedru
 ohne ein Buch neu zu drucken. `python3 build.py` erzeugt die Seiten, GitHub Pages liefert sie aus.
 
 `sterne/index.html` ist die Seite zum »Großen Buch der Sternbilder«. Sie ist von Hand geschrieben, nicht von `build.py`,
-deshalb darf `sterne` selbst kein Schlüssel in `links.json` werden. Solange ein Band noch nicht erschienen ist, führen seine
-Codes (`sterne/band-2`, `sterne/band-3`, `sterne/bewerten-1`, `sterne/goodreads-1` bis `-3`) auf diese Seite. Sobald es ihn bei
-Amazon gibt, kommt das neue Ziel in `links.json`. Die Goodreads-Codes stehen hinten in jedem Band neben dem Amazon-Code zur
-Bewertung. Eine Goodreads-Seite gibt es erst, wenn Goodreads das erschienene Buch aufgenommen hat: dann zeigt
+deshalb darf `sterne` selbst kein Schlüssel in `links.json` werden. Die neun Codes `sterne/band-1` bis `-3`,
+`sterne/bewerten-1` bis `-3` und `sterne/goodreads-1` bis `-3` stehen in frühen Testdrucken. Sie bleiben und führen auf diese
+Seite: `band-*` auf den Abschnitt »Das Buch« (`#buch`), `bewerten-*` und `goodreads-*` auf »Das Buch bewerten«
+(`#bewerten`). Sobald man das Buch kaufen und bewerten kann, kommen die neuen Ziele in `links.json`. Eine Goodreads-Seite
+gibt es erst, wenn Goodreads das erschienene Buch aufgenommen hat: dann zeigt
 `sterne/goodreads-<n>` auf `https://www.goodreads.com/book/isbn/<ISBN>` (Goodreads leitet das mit 301 auf die Buchseite
 weiter, solange es das Buch dort gibt; vorher ist es ein 404) oder gleich auf `https://www.goodreads.com/book/show/<id>`.
 
-Auf `sterne/` steht die Warteliste »Sag mir Bescheid, wenn Band I erscheint«. Das Formular kommt von Brevo, die
+Auf `sterne/` steht die Warteliste »Sag mir Bescheid, wenn das Buch erscheint«. Das Formular kommt von Brevo, die
 Bestätigungsmail führt nach `sterne/danke/`. Das Formular ist als iframe eingebettet, und Brevo meldet seine Höhe nicht.
 Darum hat `.wl-brevo` in `sterne/index.html` eine feste, je Bildschirmbreite gemessene Höhe. Ändert sich das Formular in
 Brevo (Texte, Felder, Farben), muss sie neu gemessen werden, mit `research/marketing/warteliste/tools/brevo_hoehe.py` im
@@ -34,25 +35,26 @@ Jede Geschichte im Sternbilder-Buch hat auf ihrer ersten Seite einen Code »Zum 
 nicht gibt, steht dort eine Warteseite. Sie nennt die Geschichte, sagt »Diese Geschichte gibt es bald zum Anhören.« und
 verlinkt die Warteliste und die Seite zum Buch. Wer liest, sagt die Warteseite nicht.
 
-Ist eine Geschichte aufgenommen, steht unter derselben Adresse die Seite mit dem Player: Titel, Band und Sternbild, der
-Player, die Länge, die nächste Geschichte, die Liste aller Geschichten des Bandes (`sterne/hoeren/band-1/`, `band-2/`,
-`band-3/`) und unten die kleine Zeile »Gelesen mit einer KI-Stimme.«. Gesprochen wird über die KI nichts, das sagt nur
-diese Zeile. Die Aufnahme liegt daneben als `sterne/hoeren/<name>/<name>.mp3` (mono, 64 kbit/s). Weil die Adresse gleich
-bleibt, ändern sich dabei weder `links.json` noch der gedruckte Code.
+Ist eine Geschichte aufgenommen, steht unter derselben Adresse die Seite mit dem Player: Titel und Sternbild, der Player,
+die Länge, die nächste aufgenommene Geschichte in der Reihenfolge des Buchs, die Liste aller Geschichten (`sterne/hoeren/`)
+und unten die kleine Zeile »Gelesen mit einer KI-Stimme.«. Gesprochen wird über die KI nichts, das sagt nur diese Zeile.
+Die alten Adressen der Liste, `sterne/hoeren/band-1/` und `band-2/`, leiten auf `sterne/hoeren/` weiter.
+Die Aufnahme liegt daneben als `sterne/hoeren/<name>/<name>.mp3` (mono, 64 kbit/s). Weil die Adresse gleich bleibt, ändern
+sich dabei weder `links.json` noch der gedruckte Code.
 
 `python3 tools/hoeren.py --aufnahmen ../kinderbuch-sterne/hoer/aufnahmen` holt neue oder geänderte Aufnahmen
-(Liste mit Prüfsummen in `tools/hoeren-aufnahmen.json`), schreibt alle Warteseiten, Seiten mit Player und Listen, trägt die
+(Liste mit Prüfsummen in `tools/hoeren-aufnahmen.json`), schreibt alle Warteseiten, Seiten mit Player und die Liste, trägt die
 Weiterleitungen in `links.json` und die Erwartungen in `tools/link-checks.json` ein (Stichwort »bald zum Anhören« auf der
 Warteseite, »Gelesen mit einer KI-Stimme« auf der Seite mit Player), danach `python3 build.py`. Im Buch-Repo macht
 `tools/qr/hoer_player.py build` alles zusammen samt Vorschau und Prüfung. Keiner der Pfade unter `sterne/hoeren/` darf ein
 Schlüssel in `links.json` werden.
 
-Die Warteseiten (Zweig `hoeren`) verlinken `sterne/#warteliste`, das Impressum und den Datenschutz und müssen vor dem
-Hochladen eines Bandes zu KDP online sein. Das prüft im Buch-Repo
-`python3 -I tools/qr/hoer_redirects.py check --ref main --live --band I`. Die Seiten mit Player liegen auf dem Zweig
-`hoeren-player`, der auf `hoeren` aufbaut. Er geht erst online, wenn Johannes die Aufnahmen abgehört und freigegeben hat.
-Vorher die Commits des Zweigs zu einem zusammenfassen, damit ersetzte Aufnahmen (Nachaufnahmen) nicht in der Geschichte
-des Repos liegen bleiben.
+Die Warteseiten (Zweig `hoeren`) verlinken `sterne/#warteliste`, das Impressum und den Datenschutz und müssen online sein,
+bevor das Buch in den Druck geht. Das prüft im Buch-Repo
+`python3 -I tools/qr/hoer_redirects.py check --tree ORDNER --live` (ORDNER ist der Ordner mit dieser Website). Die Seiten
+mit Player liegen auf dem Zweig `hoeren-player`, der auf `hoeren` aufbaut. Er geht erst online, wenn Johannes die Aufnahmen
+abgehört und freigegeben hat. Vorher die Commits des Zweigs zu einem zusammenfassen, damit ersetzte Aufnahmen
+(Nachaufnahmen) nicht in der Geschichte des Repos liegen bleiben.
 
 ## Monatliche Prüfung
 

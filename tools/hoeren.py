@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
-"""Die Geschichten des Sternbilder-Buchs zum Anhören: Warteseiten, Seiten mit Player, eine Liste je Band, Weiterleitungen.
+"""Die Geschichten des Sternbilder-Buchs zum Anhören: Warteseiten, Seiten mit Player, eine Liste aller Geschichten, Weiterleitungen.
 
 Jede Geschichte trägt auf ihrer ersten Seite einen Code »Zum Anhören« mit der Adresse jrummel.de/s/hoer-<name> (Liste:
 tools/hoeren.json, erzeugt im Buch-Repo mit tools/qr/hoer_redirects.py export). Jede dieser Weiterleitungen führt auf
 sterne/hoeren/<name>/. Dort steht
   - solange es die Aufnahme noch nicht gibt, die Warteseite: Sie nennt die Geschichte, sagt, dass es sie bald zum Anhören gibt,
     und verlinkt die Warteliste und die Seite zum Buch,
-  - sobald die Aufnahme da ist, die Seite mit dem Player: Titel, Band und Sternbild, der Player, die Länge, die nächste
-    Geschichte des Bandes, die Liste aller Geschichten des Bandes, die Seite zum Buch und unten die kleine Zeile »Gelesen mit
-    einer KI-Stimme.« (seine Regel vom 14. Dez. 2026: gesprochen wird nichts über die KI, die Seite sagt es in dieser Zeile).
+  - sobald die Aufnahme da ist, die Seite mit dem Player: Titel und Sternbild, der Player, die Länge, die nächste
+    aufgenommene Geschichte in der Reihenfolge des Buchs, die Liste aller Geschichten, die Seite zum Buch und unten die kleine
+    Zeile »Gelesen mit einer KI-Stimme.« (seine Regel vom 14. Dez. 2026: gesprochen wird nichts über die KI, die Seite sagt es
+    in dieser Zeile).
     Die Aufnahme liegt daneben als sterne/hoeren/<name>/<name>.mp3 (MP3, mono, 64 kbit/s).
 Die Adresse bleibt dieselbe, also ändert sich weder links.json noch der gedruckte Code, wenn die Warteseite dem Player weicht.
-Für jeden Band mit mindestens einer Aufnahme gibt es die Liste sterne/hoeren/band-<1|2|3>/.
+Sobald es mindestens eine Aufnahme gibt, steht die Liste aller Geschichten unter sterne/hoeren/. Die alten Adressen
+sterne/hoeren/band-1/ und band-2/ leiten seit dem 17. Dez. 2026 dorthin weiter, damit geteilte Links weiter gehen.
 
 Dieses Skript
   - holt mit --aufnahmen DIR die fertigen Aufnahmen DIR/<name>.mp3 (im Buch-Repo hoer/aufnahmen/, dort bleiben sie liegen):
@@ -20,12 +22,12 @@ Dieses Skript
     vielleicht gerade noch geschrieben und wartet auf den nächsten Lauf. Eine unveränderte Aufnahme wird nicht neu kopiert.
     Was hier liegt, steht in tools/hoeren-aufnahmen.json (Prüfsummen, Länge),
   - schreibt sterne/hoeren/<name>/index.html für jede Geschichte, die Warteseite oder die Seite mit Player (von Hand nichts
-    daran ändern, sondern hier), und die Listen der Bände,
+    daran ändern, sondern hier), die Liste sterne/hoeren/index.html und die Weiterleitungen der alten Listen,
   - trägt in links.json "s/hoer-<name>" -> https://jrummel.de/sterne/hoeren/<name>/ ein, aber nur, solange dort noch nichts
     anderes steht,
   - trägt für diese Weiterleitungen die Erwartungen in tools/link-checks.json ein (Endadresse jrummel.de, Stichwort »bald zum
     Anhören« auf der Warteseite, »Gelesen mit einer KI-Stimme« auf der Seite mit Player), damit die monatliche Prüfung beide liest,
-  - schreibt mit --vorschau DIR dieselben Seiten mit Player und die Listen noch einmal nach DIR, zum Ansehen ohne Server
+  - schreibt mit --vorschau DIR dieselben Seiten mit Player und die Liste noch einmal nach DIR, zum Ansehen ohne Server
     (Links auf index.html ausgeschrieben, Impressum, Datenschutz und die Seite zum Buch auf der echten jrummel.de).
 Danach: python3 build.py (macht s/hoer-<name>/index.html).
 Aufruf: python3 tools/hoeren.py [--aufnahmen ../kinderbuch-sterne/hoer/aufnahmen] [--vorschau DIR]
@@ -39,7 +41,9 @@ STICHWORT = "bald zum Anhören"
 KI = "Gelesen mit einer KI-Stimme."                   # die einzige Zeile über die KI, klein unten auf der Seite mit Player
 STICHWORT_PLAYER = "Gelesen mit einer KI-Stimme"
 LISTE = ROOT / "tools/hoeren-aufnahmen.json"
-NR = {"I": 1, "II": 2, "III": 3}
+BUCH = "Die Geschichte steht im »Großen Buch der Sternbilder«."
+ALBUM = "Das große Buch der Sternbilder"              # der Name auf dem Sperrbildschirm des Handys
+ALTE_LISTEN = ("band-1", "band-2")                   # alte Adressen der Liste, seit 17. Dez. 2026 Weiterleitungen
 FRISCH = 120                                          # Sekunden: so jung wird eine Aufnahme vielleicht noch geschrieben
 E = lambda s: html.escape(str(s), quote=True)        # noqa: E731
 
@@ -101,7 +105,7 @@ PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0
 PAUSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>'
 
 # Der Player: ohne JavaScript spielt das <audio> mit den Knöpfen des Browsers. Mit JavaScript ein großer Knopf, eine Leiste,
-# 15 Sekunden zurück und vor, die Stelle, an der man aufgehört hat (nur in diesem Browser gemerkt), und Titel und Band auf dem
+# 15 Sekunden zurück und vor, die Stelle, an der man aufgehört hat (nur in diesem Browser gemerkt), und Titel und Buch auf dem
 # Sperrbildschirm des Handys.
 JS = """(function(){
 var C=%s,a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
@@ -157,10 +161,10 @@ def seite(s):
 <body>
 <div class="wrap"><nav><a href="../../../">Johannes Rummel</a><a href="../../">Das große Buch der Sternbilder</a></nav></div>
 <main class="wrap">
-<p class="kick">Band {E(s["band"])} · {E(s["kicker"])}</p>
+<p class="kick">{E(s["kicker"])}</p>
 <h1>{E(s["title"])}</h1>
 <p class="lead">{E(SATZ)}</p>
-<p class="soft">Die Geschichte steht in Band {E(s["band"])} »{E(s["band_title"])}«.</p>
+<p class="soft">{E(BUCH)}</p>
 <p class="go"><a class="btn" href="../../#warteliste">Zur Warteliste</a><a href="../../">Zum Buch</a></p>
 </main>
 <footer><div class="wrap"><a href="../../../impressum/">Impressum</a><a href="../../../datenschutz/">Datenschutz</a><a href="../../../">Startseite</a></div></footer>
@@ -177,6 +181,20 @@ class Links:
 
     def nebenan(self, x):
         return f"../{x}/index.html" if self.vorschau else f"../{x}/"
+
+    def liste(self):
+        """von sterne/hoeren/<x>/ auf die Liste sterne/hoeren/"""
+        return "../index.html" if self.vorschau else "../"
+
+    def von_liste(self, x):
+        """von der Liste sterne/hoeren/ auf sterne/hoeren/<x>/"""
+        return f"{x}/index.html" if self.vorschau else f"{x}/"
+
+    def website_von_liste(self, pfad=""):
+        """von der Liste (zwei Ebenen tief) auf die Website"""
+        if self.vorschau:
+            return SITE + pfad
+        return "../" + pfad[7:] if pfad.startswith("sterne/") else "../../" + pfad
 
     def website(self, pfad=""):
         if self.vorschau:
@@ -198,7 +216,9 @@ def zusammen(sek):
     return st if m == 0 else f"{st} {m} {'Minute' if m == 1 else 'Minuten'}"
 
 
-def kopf(titel, beschreibung):
+def kopf(titel, beschreibung, tiefe="../../../"):
+    """der Kopf einer Seite; tiefe = der Weg zurück zur Wurzel der Website (für die Schriften)"""
+    css = CSS.replace("url(../../../", f"url({tiefe}")
     return f"""<!doctype html>
 <html lang="de">
 <head>
@@ -209,7 +229,7 @@ def kopf(titel, beschreibung):
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0b0f">
 <style>
-{CSS}
+{css}
 {CSS_PLAYER}
 </style>
 </head>
@@ -229,16 +249,15 @@ def nav(L):
 
 def player_seite(s, a, naechste, L, src):
     """die Seite mit Player für die Geschichte s mit der Aufnahme a (Eintrag in tools/hoeren-aufnahmen.json)"""
-    name, nr = s["key"][5:], NR[s["band"]]
-    cfg = dict(name=name, dauer=round(a["sekunden"], 2), titel=s["title"], album=f"Das große Buch der Sternbilder · Band {s['band']}",
+    name = s["key"][5:]
+    cfg = dict(name=name, dauer=round(a["sekunden"], 2), titel=s["title"], album=ALBUM,
                bild="../../../sterne.webp", play=PLAY, pause=PAUSE)
     js = JS % json.dumps(cfg, ensure_ascii=False).replace("</", "<\\/")
     weiter = (f'<p class="weiter">Als Nächstes: <a href="{L.nebenan(naechste["key"][5:])}">{E(naechste["title"])}</a></p>\n'
               if naechste else "")
-    return (kopf(f"{s['title']} · Zum Anhören", f"Die Geschichte »{s['title']}« aus Band {s['band']} des großen Buchs der "
-                 "Sternbilder zum Anhören.")
+    return (kopf(f"{s['title']} · Zum Anhören", f"Die Geschichte »{s['title']}« aus dem großen Buch der Sternbilder zum Anhören.")
             + nav(L) + f"""<main class="wrap">
-<p class="kick">Band {E(s["band"])} · {E(s["kicker"])}</p>
+<p class="kick">{E(s["kicker"])}</p>
 <h1>{E(s["title"])}</h1>
 <p class="lead">Etwa {minuten(a["sekunden"])} zum Anhören.</p>
 <section class="player" aria-label="Player">
@@ -252,40 +271,53 @@ def player_seite(s, a, naechste, L, src):
 <p class="merk" hidden>Du warst zuletzt bei <span></span>. <button type="button">Von vorn</button></p>
 <p class="fehler" hidden>Die Aufnahme lädt gerade nicht. Lade die Seite bitte noch einmal.</p>
 </section>
-<p class="soft">Die Geschichte steht in Band {E(s["band"])} »{E(s["band_title"])}«.</p>
-{weiter}<p class="go"><a class="btn" href="{L.nebenan(f"band-{nr}")}">Alle Geschichten aus Band {E(s["band"])}</a><a href="{L.website("sterne/")}">Zum Buch</a><a href="{E(src)}" download="{E(s["title"])}.mp3">Als MP3 speichern</a></p>
+<p class="soft">{E(BUCH)}</p>
+{weiter}<p class="go"><a class="btn" href="{L.liste()}">Alle Geschichten</a><a href="{L.website("sterne/")}">Zum Buch</a><a href="{E(src)}" download="{E(s["title"])}.mp3">Als MP3 speichern</a></p>
 </main>
 """ + fuss(L) + f"<script>\n{js}\n</script>\n</body></html>\n")
 
 
-def band_seite(band, geschichten, auf, L):
-    """die Liste eines Bandes: jede Geschichte in Buchreihenfolge, aufgenommene mit Link und Länge, die anderen mit »bald«"""
+def liste_seite(geschichten, auf, L):
+    """die Liste aller Geschichten in der Reihenfolge des Buchs, aufgenommene mit Link und Länge, die anderen mit »bald«
+    (sterne/hoeren/index.html, zwei Ebenen tief)"""
     da = [s for s in geschichten if s["key"][5:] in auf]
     sek = sum(auf[s["key"][5:]]["sekunden"] for s in da)
     n = len(geschichten)
     satz = (f"Alle {n} Geschichten, zusammen etwa {zusammen(sek)}." if len(da) == n else
-            f"{len(da)} von {n} Geschichten gibt es schon zum Anhören, zusammen etwa {zusammen(sek)}. Die anderen kommen bald.")
+            f"{len(da)} Geschichten gibt es schon zum Anhören, zusammen etwa {zusammen(sek)}. Die anderen kommen bald.")
     zeilen = []
     for s in geschichten:
         nm = s["key"][5:]
         inhalt = f'<span class="k">{E(s["kicker"])}</span><span class="t">{E(s["title"])}</span>'
         if nm in auf:
-            zeilen.append(f'<li><a href="{L.nebenan(nm)}">{inhalt}<span class="d">{minuten(auf[nm]["sekunden"]).replace("Minuten", "Min.").replace("Minute", "Min.")}</span></a></li>')
+            zeilen.append(f'<li><a href="{L.von_liste(nm)}">{inhalt}<span class="d">{minuten(auf[nm]["sekunden"]).replace("Minuten", "Min.").replace("Minute", "Min.")}</span></a></li>')
         else:
             zeilen.append(f'<li><div class="off">{inhalt}<span class="d">bald</span></div></li>')
-    bt = geschichten[0]["band_title"]
-    return (kopf(f"Band {band} zum Anhören", f"Die Geschichten aus Band {band} des großen Buchs der Sternbilder zum Anhören.")
-            + nav(L) + f"""<main class="wrap">
+    oben = (f'<div class="wrap"><nav><a href="{L.website_von_liste()}">Johannes Rummel</a>'
+            f'<a href="{L.website_von_liste("sterne/")}">Das große Buch der Sternbilder</a></nav></div>\n')
+    unten = (f'<footer><div class="wrap"><span class="ki">{E(KI)}</span><a href="{L.website_von_liste("impressum/")}">Impressum</a>'
+             f'<a href="{L.website_von_liste("datenschutz/")}">Datenschutz</a><a href="{L.website_von_liste()}">Startseite</a></div></footer>\n')
+    return (kopf("Alle Geschichten zum Anhören", "Die Geschichten aus dem großen Buch der Sternbilder zum Anhören.",
+                 tiefe="../../")
+            + oben + f"""<main class="wrap">
 <p class="kick">Das große Buch der Sternbilder</p>
-<h1>Band {E(band)} zum Anhören</h1>
-<p class="lead">»{E(bt)}«</p>
-<p class="soft">{E(satz)}</p>
+<h1>Alle Geschichten zum Anhören</h1>
+<p class="lead">{E(satz)}</p>
 <ol class="liste">
 """ + "\n".join(zeilen) + f"""
 </ol>
-<p class="go"><a href="{L.website("sterne/")}">Zum Buch</a></p>
+<p class="go"><a href="{L.website_von_liste("sterne/")}">Zum Buch</a></p>
 </main>
-""" + fuss(L) + "</body></html>\n")
+""" + unten + "</body></html>\n")
+
+
+def umleitung(url):
+    """eine alte Adresse unter sterne/hoeren/, die weiterleitet (dieselbe Form wie die Seiten von build.py)"""
+    u = E(url)
+    return (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Weiterleitung</title>'
+            f'<meta http-equiv="refresh" content="0; url={u}"><link rel="canonical" href="{u}">'
+            f'<meta name="robots" content="noindex"></head><body><p>Weiter zu <a href="{u}">{u}</a></p>'
+            f'<script>location.replace({json.dumps(url)})</script></body></html>\n')
 
 
 def sha(p):
@@ -344,38 +376,39 @@ def holen(stories, quelle, auf):
 
 
 def schreiben(stories, auf, L, ziel_root, quelle=None):
-    """alle Seiten nach ziel_root; ohne Vorschau auch die Warteseiten, mit Vorschau nur Player und Listen"""
-    baende = {}
-    for s in stories:
-        baende.setdefault(s["band"], []).append(s)
+    """alle Seiten nach ziel_root; ohne Vorschau auch die Warteseiten und die Weiterleitungen der alten Listen, mit Vorschau nur
+    Player und Liste. »Als Nächstes« ist die nächste aufgenommene Geschichte in der Reihenfolge des Buchs."""
     n_player = n_warte = 0
-    for band, gs in baende.items():
-        da = [s for s in gs if s["key"][5:] in auf]
-        for i, s in enumerate(gs):
-            nm = s["key"][5:]
-            out = ziel_root / s["path"] / "index.html"
-            if nm not in auf:
-                if not L.vorschau:
-                    out.parent.mkdir(parents=True, exist_ok=True)
-                    out.write_text(seite(s), encoding="utf-8")
-                    n_warte += 1
-                continue
-            a = auf[nm]
-            nach = [t for t in gs[i + 1:] if t in da]
-            src = f"{nm}.mp3"
-            out.parent.mkdir(parents=True, exist_ok=True)
-            if L.vorschau:
-                q = pathlib.Path(quelle) / a["quelle"] if quelle else None
-                if a["kopiert"] and q and q.is_file() and sha(q) == a["sha256"]:
-                    src = os.path.relpath(q, out.parent)       # dieselben Bytes wie auf der Website, ohne Kopie
-                else:
-                    shutil.copyfile(ROOT / a["datei"], out.parent / src)
-            out.write_text(player_seite(s, a, nach[0] if nach else None, L, src), encoding="utf-8")
-            n_player += 1
-        if da:
-            out = ziel_root / f"sterne/hoeren/band-{NR[band]}/index.html"
-            out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(band_seite(band, gs, auf, L), encoding="utf-8")
+    for i, s in enumerate(stories):
+        nm = s["key"][5:]
+        out = ziel_root / s["path"] / "index.html"
+        if nm not in auf:
+            if not L.vorschau:
+                out.parent.mkdir(parents=True, exist_ok=True)
+                out.write_text(seite(s), encoding="utf-8")
+                n_warte += 1
+            continue
+        a = auf[nm]
+        nach = [t for t in stories[i + 1:] if t["key"][5:] in auf]
+        src = f"{nm}.mp3"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        if L.vorschau:
+            q = pathlib.Path(quelle) / a["quelle"] if quelle else None
+            if a["kopiert"] and q and q.is_file() and sha(q) == a["sha256"]:
+                src = os.path.relpath(q, out.parent)       # dieselben Bytes wie auf der Website, ohne Kopie
+            else:
+                shutil.copyfile(ROOT / a["datei"], out.parent / src)
+        out.write_text(player_seite(s, a, nach[0] if nach else None, L, src), encoding="utf-8")
+        n_player += 1
+    if any(s["key"][5:] in auf for s in stories):
+        out = ziel_root / "sterne/hoeren/index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(liste_seite(stories, auf, L), encoding="utf-8")
+        if not L.vorschau:
+            for alt in ALTE_LISTEN:
+                o = ziel_root / f"sterne/hoeren/{alt}/index.html"
+                o.parent.mkdir(parents=True, exist_ok=True)
+                o.write_text(umleitung(f"{SITE}sterne/hoeren/"), encoding="utf-8")
     return n_player, n_warte
 
 
@@ -388,7 +421,8 @@ def main():
     stories = d["stories"]
     for s in stories:
         assert s["key"].startswith("hoer-") and s["path"] == "sterne/hoeren/" + s["key"][5:], s
-    assert not {f"band-{n}" for n in NR.values()} & {s["key"][5:] for s in stories}
+    assert not set(ALTE_LISTEN) & {s["key"][5:] for s in stories}
+    assert not any({"band", "band_title"} & set(s) for s in stories), "tools/hoeren.json: die Felder band und band_title gibt es nicht mehr"
     liste = json.loads(LISTE.read_text(encoding="utf-8")) if LISTE.exists() else dict(
         _hinweis="Die Aufnahmen neben den Seiten sterne/hoeren/<name>/<name>.mp3, geholt von tools/hoeren.py --aufnahmen "
                  "(Quelle: hoer/aufnahmen/<name>.mp3 im Buch-Repo). sekunden = Länge, kopiert = Byte für Byte wie die Quelle.",

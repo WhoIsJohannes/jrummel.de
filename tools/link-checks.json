@@ -566,17 +566,47 @@
   "host": "www.windy.com",
   "keyword": "Windy"
  },
+ "sterne/band-1": {
+  "url": "https://jrummel.de/sterne/#buch",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
  "sterne/band-2": {
-  "url": "https://jrummel.de/sterne/#band-2",
+  "url": "https://jrummel.de/sterne/#buch",
   "host": "jrummel.de",
   "keyword": "Das große Buch der Sternbilder"
  },
  "sterne/band-3": {
-  "url": "https://jrummel.de/sterne/#band-3",
+  "url": "https://jrummel.de/sterne/#buch",
   "host": "jrummel.de",
   "keyword": "Das große Buch der Sternbilder"
  },
  "sterne/bewerten-1": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/bewerten-2": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/bewerten-3": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/goodreads-1": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/goodreads-2": {
+  "url": "https://jrummel.de/sterne/#bewerten",
+  "host": "jrummel.de",
+  "keyword": "Das große Buch der Sternbilder"
+ },
+ "sterne/goodreads-3": {
   "url": "https://jrummel.de/sterne/#bewerten",
   "host": "jrummel.de",
   "keyword": "Das große Buch der Sternbilder"
