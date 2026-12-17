@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Der Delfin, der Arion rettete · Zum Anhören</title>
-<meta name="description" content="Diese Geschichte gibt es bald zum Anhören.">
+<meta name="description" content="Die Geschichte »Der Delfin, der Arion rettete« aus Band II des großen Buchs der Sternbilder zum Anhören.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0b0f">
 <style>
@@ -35,6 +35,31 @@ footer{font-size:.9rem;margin-top:clamp(56px,9vw,110px);border-top:1px solid var
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:flex-end}
 nav a{white-space:nowrap}
 @media (max-width:560px){.go a.btn{width:100%;text-align:center}}
+.player{margin-top:1.6rem;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,4vw,26px)}
+.player audio{display:block;width:100%}
+.ui{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center}
+.ui[hidden],.merk[hidden],.fehler[hidden]{display:none}
+.play{grid-row:span 2;width:72px;height:72px;border:0;border-radius:50%;background:var(--gold);color:#17140a;display:grid;place-items:center;cursor:pointer;padding:0}
+.play:hover{background:#f8dd94}
+.play svg{width:30px;height:30px;fill:currentColor}
+.seek{width:100%;height:32px;margin:0;accent-color:var(--gold);cursor:pointer;background:transparent}
+.zeit{display:flex;justify-content:space-between;color:var(--soft);font-size:.95rem;font-variant-numeric:tabular-nums}
+.spr{grid-column:1/-1;display:flex;gap:10px;margin-top:10px}
+.spr button{flex:1;min-height:44px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;font-weight:500;cursor:pointer}
+.spr button:hover{border-color:var(--soft)}
+.merk,.fehler{margin-top:14px;color:var(--soft);font-size:.95rem}
+.merk button{background:none;border:0;color:var(--gold);font:inherit;font-weight:600;padding:0;cursor:pointer;text-decoration:underline}
+.weiter{margin-top:1.6rem}
+.weiter a{font-weight:600;color:var(--gold)}
+.liste{list-style:none;padding:0;margin:1.8rem 0 0;border-top:1px solid var(--line)}
+.liste li{border-bottom:1px solid var(--line)}
+.liste a,.liste .off{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:12px 2px;text-decoration:none}
+.liste a:hover .t{color:var(--gold)}
+.liste .k{font-size:.9rem;color:var(--soft)}
+.liste .t{grid-column:1;font-weight:600;font-size:1.08rem;line-height:1.35}
+.liste .d{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.liste .off .t{color:var(--soft);font-weight:500}
+footer .ki{margin-right:auto}
 </style>
 </head>
 <body>
@@ -42,9 +67,58 @@ nav a{white-space:nowrap}
 <main class="wrap">
 <p class="kick">Band II · Delphin</p>
 <h1>Der Delfin, der Arion rettete</h1>
-<p class="lead">Diese Geschichte gibt es bald zum Anhören.</p>
+<p class="lead">Etwa 7 Minuten zum Anhören.</p>
+<section class="player" aria-label="Player">
+<audio src="del.mp3" preload="metadata" controls></audio>
+<div class="ui" hidden>
+<button class="play" type="button" aria-label="Abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
+<input class="seek" type="range" min="0" max="400" step="1" value="0" aria-label="Stelle in der Geschichte">
+<div class="zeit"><span class="cur">0:00</span><span class="dur">6:39</span></div>
+<div class="spr"><button type="button" data-s="-15" aria-label="15 Sekunden zurück">15 s zurück</button><button type="button" data-s="15" aria-label="15 Sekunden vor">15 s vor</button></div>
+</div>
+<p class="merk" hidden>Du warst zuletzt bei <span></span>. <button type="button">Von vorn</button></p>
+<p class="fehler" hidden>Die Aufnahme lädt gerade nicht. Lade die Seite bitte noch einmal.</p>
+</section>
 <p class="soft">Die Geschichte steht in Band II »Die ältesten Bilder und die verrücktesten Ideen«.</p>
-<p class="go"><a class="btn" href="../../#warteliste">Zur Warteliste</a><a href="../../">Zum Buch</a></p>
+<p class="weiter">Als Nächstes: <a href="../equ/">Das Füllen ohne Geschichte</a></p>
+<p class="go"><a class="btn" href="../band-2/">Alle Geschichten aus Band II</a><a href="../../">Zum Buch</a><a href="del.mp3" download="Der Delfin, der Arion rettete.mp3">Als MP3 speichern</a></p>
 </main>
-<footer><div class="wrap"><a href="../../../impressum/">Impressum</a><a href="../../../datenschutz/">Datenschutz</a><a href="../../../">Startseite</a></div></footer>
+<footer><div class="wrap"><span class="ki">Gelesen mit einer KI-Stimme.</span><a href="../../../impressum/">Impressum</a><a href="../../../datenschutz/">Datenschutz</a><a href="../../../">Startseite</a></div></footer>
+<script>
+(function(){
+var C={"name": "del", "dauer": 399.02, "titel": "Der Delfin, der Arion rettete", "album": "Das große Buch der Sternbilder · Band II", "bild": "../../../sterne.webp", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z\"/><\/svg>", "pause": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><rect x=\"13.8\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><\/svg>"},a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
+seek=ui.querySelector('.seek'),cur=ui.querySelector('.cur'),dur=ui.querySelector('.dur'),merk=document.querySelector('.merk'),
+fehler=document.querySelector('.fehler'),start=0,letzte=-9,ziehen=false,KEY='hoeren-'+C.name;
+function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function len(){return isFinite(a.duration)&&a.duration>0?a.duration:C.dauer}
+function jetzt(){return start||a.currentTime}
+function zeig(){var d=len(),t=jetzt();seek.max=Math.ceil(d);if(!ziehen)seek.value=Math.floor(t);cur.textContent=fmt(ziehen?+seek.value:t);
+dur.textContent=fmt(d);seek.setAttribute('aria-valuetext',fmt(t)+' von '+fmt(d))}
+function knopf(){var p=a.paused;btn.innerHTML=p?C.play:C.pause;btn.setAttribute('aria-label',p?'Abspielen':'Anhalten')}
+function geh(t){t=Math.min(len(),Math.max(0,t));if(a.readyState>=1){a.currentTime=t;start=0}else{start=t}zeig()}
+function merke(t){try{if(t>15&&t<len()-20)localStorage.setItem(KEY,String(Math.floor(t)));else localStorage.removeItem(KEY)}catch(e){}}
+a.controls=false;ui.hidden=false;knopf();zeig();
+var alt=0;try{alt=parseFloat(localStorage.getItem(KEY))||0}catch(e){}
+if(alt>15&&alt<C.dauer-20){start=alt;merk.querySelector('span').textContent=fmt(alt);merk.hidden=false;zeig()}
+merk.querySelector('button').onclick=function(){merk.hidden=true;geh(0);merke(0)};
+a.addEventListener('loadedmetadata',function(){if(start){a.currentTime=start;start=0}zeig()});
+btn.onclick=function(){if(a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){})}else a.pause()};
+seek.addEventListener('input',function(){ziehen=true;cur.textContent=fmt(+seek.value)});
+seek.addEventListener('change',function(){ziehen=false;geh(+seek.value)});
+ui.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){geh(jetzt()+(+b.getAttribute('data-s')))}});
+a.addEventListener('play',function(){knopf();merk.hidden=true});
+a.addEventListener('pause',function(){knopf();merke(a.currentTime)});
+a.addEventListener('timeupdate',function(){zeig();var t=a.currentTime;if(Math.abs(t-letzte)>=5){letzte=t;merke(t)}});
+a.addEventListener('ended',function(){knopf();merke(0)});
+a.addEventListener('error',function(){ui.hidden=true;a.controls=true;fehler.hidden=false});
+if('mediaSession' in navigator){try{
+navigator.mediaSession.metadata=new MediaMetadata({title:C.titel,artist:'Johannes Rummel',album:C.album,
+artwork:[{src:new URL(C.bild,location.href).href,sizes:'1454x761',type:'image/webp'}]});
+navigator.mediaSession.setActionHandler('play',function(){a.play()});
+navigator.mediaSession.setActionHandler('pause',function(){a.pause()});
+navigator.mediaSession.setActionHandler('seekbackward',function(){geh(jetzt()-15)});
+navigator.mediaSession.setActionHandler('seekforward',function(){geh(jetzt()+15)});
+}catch(e){}}
+})();
+</script>
 </body></html>
