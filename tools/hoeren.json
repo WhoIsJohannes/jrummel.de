@@ -296,12 +296,6 @@
    "title": "Ein Lesefehler und zwei Hunde"
   },
   {
-   "key": "hoer-sxt",
-   "path": "sterne/hoeren/sxt",
-   "kicker": "Sextant",
-   "title": "Das verbrannte Messgerät"
-  },
-  {
    "key": "hoer-ant",
    "path": "sterne/hoeren/ant",
    "kicker": "Luftpumpe und Kompass",
@@ -312,6 +306,12 @@
    "path": "sterne/hoeren/sct",
    "kicker": "Schild",
    "title": "Hevelius, der Brand und der Schild"
+  },
+  {
+   "key": "hoer-sxt",
+   "path": "sterne/hoeren/sxt",
+   "kicker": "Sextant",
+   "title": "Das verbrannte Messgerät"
   },
   {
    "key": "hoer-sued",

@@ -32,6 +32,11 @@
   "host": "uhr.ptb.de",
   "keyword": "PTB Uhr"
  },
+ "s/bildnachweis": {
+  "url": "https://jrummel.de/sterne/bildnachweis/",
+  "host": "jrummel.de",
+  "keyword": "Bildnachweis"
+ },
  "s/blitze": {
   "url": "https://www.windy.com/-Weather-radar-radar?radar,49.5,10.0,5",
   "host": "www.windy.com",
@@ -123,7 +128,7 @@
  "s/hoer-ant": {
   "url": "https://jrummel.de/sterne/hoeren/ant/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-aql": {
   "url": "https://jrummel.de/sterne/hoeren/aql/",
@@ -153,7 +158,7 @@
  "s/hoer-cam": {
   "url": "https://jrummel.de/sterne/hoeren/cam/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-cap": {
   "url": "https://jrummel.de/sterne/hoeren/cap/",
@@ -213,7 +218,7 @@
  "s/hoer-cvn": {
   "url": "https://jrummel.de/sterne/hoeren/cvn/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-cyg": {
   "url": "https://jrummel.de/sterne/hoeren/cyg/",
@@ -243,7 +248,7 @@
  "s/hoer-for": {
   "url": "https://jrummel.de/sterne/hoeren/for/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-gem": {
   "url": "https://jrummel.de/sterne/hoeren/gem/",
@@ -253,7 +258,7 @@
  "s/hoer-gru": {
   "url": "https://jrummel.de/sterne/hoeren/gru/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-her": {
   "url": "https://jrummel.de/sterne/hoeren/her/",
@@ -268,7 +273,7 @@
  "s/hoer-lac": {
   "url": "https://jrummel.de/sterne/hoeren/lac/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-leo": {
   "url": "https://jrummel.de/sterne/hoeren/leo/",
@@ -288,7 +293,7 @@
  "s/hoer-lmi": {
   "url": "https://jrummel.de/sterne/hoeren/lmi/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-lyr": {
   "url": "https://jrummel.de/sterne/hoeren/lyr/",
@@ -298,7 +303,7 @@
  "s/hoer-mon": {
   "url": "https://jrummel.de/sterne/hoeren/mon/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-mond": {
   "url": "https://jrummel.de/sterne/hoeren/mond/",
@@ -353,7 +358,7 @@
  "s/hoer-sct": {
   "url": "https://jrummel.de/sterne/hoeren/sct/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-sge": {
   "url": "https://jrummel.de/sterne/hoeren/sge/",
@@ -368,12 +373,12 @@
  "s/hoer-sued": {
   "url": "https://jrummel.de/sterne/hoeren/sued/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-sxt": {
   "url": "https://jrummel.de/sterne/hoeren/sxt/",
   "host": "jrummel.de",
-  "keyword": "bald zum Anhören"
+  "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/hoer-tau": {
   "url": "https://jrummel.de/sterne/hoeren/tau/",
@@ -455,6 +460,11 @@
     "keyword": "Codex Dresdensis"
    }
   ]
+ },
+ "s/mehr": {
+  "url": "https://jrummel.de/sterne/mehr/",
+  "host": "jrummel.de",
+  "keyword": "Mehr im Netz"
  },
  "s/milchstr": {
   "url": "https://www.eso.org/public/germany/images/eso1242a/zoomable/",
