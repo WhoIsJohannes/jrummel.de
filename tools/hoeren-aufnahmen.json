@@ -67,10 +67,10 @@
   "cam": {
    "datei": "sterne/hoeren/cam/cam.mp3",
    "quelle": "cam.mp3",
-   "quelle_sha256": "d6dd30223c4fa640d38006126d0ae44e475a588efb20bffce74d319c8be28cf4",
-   "sha256": "d6dd30223c4fa640d38006126d0ae44e475a588efb20bffce74d319c8be28cf4",
-   "bytes": 2751928,
-   "sekunden": 343.93,
+   "quelle_sha256": "4c4d399076582e1ebbbee7f966b351e0dbb39ce4bcfa74237372b7031ef57b70",
+   "sha256": "4c4d399076582e1ebbbee7f966b351e0dbb39ce4bcfa74237372b7031ef57b70",
+   "bytes": 2735209,
+   "sekunden": 341.84,
    "kopiert": true
   },
   "cap": {
