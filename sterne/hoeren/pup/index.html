@@ -72,21 +72,21 @@ footer .ki{margin-right:auto}
 <audio src="pup.mp3" preload="metadata" controls></audio>
 <div class="ui" hidden>
 <button class="play" type="button" aria-label="Abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg></button>
-<input class="seek" type="range" min="0" max="649" step="1" value="0" aria-label="Stelle in der Geschichte">
-<div class="zeit"><span class="cur">0:00</span><span class="dur">10:48</span></div>
+<input class="seek" type="range" min="0" max="639" step="1" value="0" aria-label="Stelle in der Geschichte">
+<div class="zeit"><span class="cur">0:00</span><span class="dur">10:38</span></div>
 <div class="spr"><button type="button" data-s="-15" aria-label="15 Sekunden zurück">15 s zurück</button><button type="button" data-s="15" aria-label="15 Sekunden vor">15 s vor</button></div>
 </div>
 <p class="merk" hidden>Du warst zuletzt bei <span></span>. <button type="button">Von vorn</button></p>
 <p class="fehler" hidden>Die Aufnahme lädt gerade nicht. Lade die Seite bitte noch einmal.</p>
 </section>
 <p class="soft">Die Geschichte steht im »Großen Buch der Sternbilder«.</p>
-<p class="weiter">Als Nächstes: <a href="../cam/">Ein Kamel mit Leopardenflecken</a></p>
+<p class="weiter">Als Nächstes: <a href="../mon/">Das Einhorn auf dem Globus und der kleine Hund</a></p>
 <p class="go"><a class="btn" href="../">Alle Geschichten</a><a href="../../">Zum Buch</a><a href="pup.mp3" download="Die Argo, das Schiff der Helden, und die Taube mit dem Zweig.mp3">Als MP3 speichern</a></p>
 </main>
 <footer><div class="wrap"><span class="ki">Gelesen mit einer KI-Stimme.</span><a href="../../../impressum/">Impressum</a><a href="../../../datenschutz/">Datenschutz</a><a href="../../../">Startseite</a></div></footer>
 <script>
 (function(){
-var C={"name": "pup", "dauer": 648.07, "titel": "Die Argo, das Schiff der Helden, und die Taube mit dem Zweig", "album": "Das große Buch der Sternbilder", "bild": "../../../sterne.webp", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z\"/><\/svg>", "pause": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><rect x=\"13.8\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><\/svg>"},a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
+var C={"name": "pup", "dauer": 638.15, "titel": "Die Argo, das Schiff der Helden, und die Taube mit dem Zweig", "album": "Das große Buch der Sternbilder", "bild": "../../../sterne.webp", "play": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z\"/><\/svg>", "pause": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><rect x=\"13.8\" y=\"5\" width=\"4.2\" height=\"14\" rx=\"1.2\"/><\/svg>"},a=document.querySelector('audio'),ui=document.querySelector('.ui'),btn=ui.querySelector('.play'),
 seek=ui.querySelector('.seek'),cur=ui.querySelector('.cur'),dur=ui.querySelector('.dur'),merk=document.querySelector('.merk'),
 fehler=document.querySelector('.fehler'),start=0,letzte=-9,ziehen=false,KEY='hoeren-'+C.name;
 function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}

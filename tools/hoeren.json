@@ -32,6 +32,156 @@
    "title": "Der König von Äthiopien"
   },
   {
+   "key": "hoer-dra",
+   "path": "sterne/hoeren/dra",
+   "kicker": "Drache",
+   "title": "Der Drache und die goldenen Äpfel"
+  },
+  {
+   "key": "hoer-cam",
+   "path": "sterne/hoeren/cam",
+   "kicker": "Giraffe",
+   "title": "Ein Kamel mit Leopardenflecken"
+  },
+  {
+   "key": "hoer-lmi",
+   "path": "sterne/hoeren/lmi",
+   "kicker": "Kleiner Löwe und Luchs",
+   "title": "Der Stern ohne Buchstaben und die Luchsaugen"
+  },
+  {
+   "key": "hoer-peg",
+   "path": "sterne/hoeren/peg",
+   "kicker": "Pegasus",
+   "title": "Pegasus und Bellerophon"
+  },
+  {
+   "key": "hoer-per",
+   "path": "sterne/hoeren/per",
+   "kicker": "Perseus",
+   "title": "Perseus und die Medusa"
+  },
+  {
+   "key": "hoer-and",
+   "path": "sterne/hoeren/and",
+   "kicker": "Andromeda",
+   "title": "Andromeda am Felsen"
+  },
+  {
+   "key": "hoer-cet",
+   "path": "sterne/hoeren/cet",
+   "kicker": "Walfisch",
+   "title": "Das Ungeheuer aus dem Meer"
+  },
+  {
+   "key": "hoer-psa",
+   "path": "sterne/hoeren/psa",
+   "kicker": "Südlicher Fisch und Mikroskop",
+   "title": "Der große Fisch im Süden und Lacaille am Kap"
+  },
+  {
+   "key": "hoer-cap",
+   "path": "sterne/hoeren/cap",
+   "kicker": "Steinbock",
+   "title": "Pan springt in den Fluss"
+  },
+  {
+   "key": "hoer-aqr",
+   "path": "sterne/hoeren/aqr",
+   "kicker": "Wassermann",
+   "title": "Ganymed schenkt ein"
+  },
+  {
+   "key": "hoer-psc",
+   "path": "sterne/hoeren/psc",
+   "kicker": "Fische",
+   "title": "Zwei Fische mit einem Band"
+  },
+  {
+   "key": "hoer-ari",
+   "path": "sterne/hoeren/ari",
+   "kicker": "Widder und Dreieck",
+   "title": "Der Widder mit dem goldenen Fell und das Dreieck als Wegweiser"
+  },
+  {
+   "key": "hoer-gru",
+   "path": "sterne/hoeren/gru",
+   "kicker": "Kranich und Bildhauer",
+   "title": "Keyser und de Houtman auf dem Weg nach Ostindien und die Werkstatt des Bildhauers"
+  },
+  {
+   "key": "hoer-for",
+   "path": "sterne/hoeren/for",
+   "kicker": "Chemischer Ofen",
+   "title": "Was kocht da?"
+  },
+  {
+   "key": "hoer-lac",
+   "path": "sterne/hoeren/lac",
+   "kicker": "Eidechse",
+   "title": "Die Eidechse zwischen den Felsen"
+  },
+  {
+   "key": "hoer-mond",
+   "path": "sterne/hoeren/mond",
+   "kicker": "Mond",
+   "title": "Wer den Mond taufte"
+  },
+  {
+   "key": "hoer-aur",
+   "path": "sterne/hoeren/aur",
+   "kicker": "Fuhrmann",
+   "title": "Die Ziege, die Zeus fütterte"
+  },
+  {
+   "key": "hoer-tau",
+   "path": "sterne/hoeren/tau",
+   "kicker": "Stier",
+   "title": "Der Stier, die Plejaden und die Regensterne"
+  },
+  {
+   "key": "hoer-gem",
+   "path": "sterne/hoeren/gem",
+   "kicker": "Zwillinge",
+   "title": "Kastor und Pollux"
+  },
+  {
+   "key": "hoer-ori",
+   "path": "sterne/hoeren/ori",
+   "kicker": "Orion",
+   "title": "Orion, der Riese"
+  },
+  {
+   "key": "hoer-cma",
+   "path": "sterne/hoeren/cma",
+   "kicker": "Großer Hund",
+   "title": "Der Hund, der alles fing"
+  },
+  {
+   "key": "hoer-eri",
+   "path": "sterne/hoeren/eri",
+   "kicker": "Eridanus",
+   "title": "Phaethons Fahrt"
+  },
+  {
+   "key": "hoer-lep",
+   "path": "sterne/hoeren/lep",
+   "kicker": "Hase und Grabstichel",
+   "title": "Zu viele Hasen auf Leros und der Grabstichel"
+  },
+  {
+   "key": "hoer-pup",
+   "path": "sterne/hoeren/pup",
+   "kicker": "Achterdeck und Taube",
+   "title": "Die Argo, das Schiff der Helden, und die Taube mit dem Zweig"
+  },
+  {
+   "key": "hoer-mon",
+   "path": "sterne/hoeren/mon",
+   "kicker": "Einhorn und Kleiner Hund",
+   "title": "Das Einhorn auf dem Globus und der kleine Hund"
+  },
+  {
    "key": "hoer-leo",
    "path": "sterne/hoeren/leo",
    "kicker": "Löwe",
@@ -42,6 +192,48 @@
    "path": "sterne/hoeren/vir",
    "kicker": "Jungfrau",
    "title": "Die Göttin, die ging"
+  },
+  {
+   "key": "hoer-hya",
+   "path": "sterne/hoeren/hya",
+   "kicker": "Wasserschlange",
+   "title": "Die Wasserschlange"
+  },
+  {
+   "key": "hoer-cnc",
+   "path": "sterne/hoeren/cnc",
+   "kicker": "Krebs",
+   "title": "Der Krebs und die Esel"
+  },
+  {
+   "key": "hoer-com",
+   "path": "sterne/hoeren/com",
+   "kicker": "Haar der Berenike",
+   "title": "Das Haar der Königin Berenike"
+  },
+  {
+   "key": "hoer-crv",
+   "path": "sterne/hoeren/crv",
+   "kicker": "Rabe und Becher",
+   "title": "Der Rabe, der log"
+  },
+  {
+   "key": "hoer-cen",
+   "path": "sterne/hoeren/cen",
+   "kicker": "Zentaur und Wolf",
+   "title": "Chiron, der weise Lehrer"
+  },
+  {
+   "key": "hoer-cvn",
+   "path": "sterne/hoeren/cvn",
+   "kicker": "Jagdhunde",
+   "title": "Ein Lesefehler und zwei Hunde"
+  },
+  {
+   "key": "hoer-ant",
+   "path": "sterne/hoeren/ant",
+   "kicker": "Luftpumpe und Kompass",
+   "title": "Die Luftpumpe und der Kompass"
   },
   {
    "key": "hoer-boo",
@@ -84,96 +276,6 @@
    "path": "sterne/hoeren/her",
    "kicker": "Herkules",
    "title": "Der Kniende: Herakles"
-  },
-  {
-   "key": "hoer-peg",
-   "path": "sterne/hoeren/peg",
-   "kicker": "Pegasus",
-   "title": "Pegasus und Bellerophon"
-  },
-  {
-   "key": "hoer-per",
-   "path": "sterne/hoeren/per",
-   "kicker": "Perseus",
-   "title": "Perseus und die Medusa"
-  },
-  {
-   "key": "hoer-and",
-   "path": "sterne/hoeren/and",
-   "kicker": "Andromeda",
-   "title": "Andromeda am Felsen"
-  },
-  {
-   "key": "hoer-aur",
-   "path": "sterne/hoeren/aur",
-   "kicker": "Fuhrmann",
-   "title": "Die Ziege, die Zeus fütterte"
-  },
-  {
-   "key": "hoer-tau",
-   "path": "sterne/hoeren/tau",
-   "kicker": "Stier",
-   "title": "Der Stier, die Plejaden und die Regensterne"
-  },
-  {
-   "key": "hoer-gem",
-   "path": "sterne/hoeren/gem",
-   "kicker": "Zwillinge",
-   "title": "Kastor und Pollux"
-  },
-  {
-   "key": "hoer-ori",
-   "path": "sterne/hoeren/ori",
-   "kicker": "Orion",
-   "title": "Orion, der Riese"
-  },
-  {
-   "key": "hoer-cma",
-   "path": "sterne/hoeren/cma",
-   "kicker": "Großer Hund",
-   "title": "Der Hund, der alles fing"
-  },
-  {
-   "key": "hoer-mond",
-   "path": "sterne/hoeren/mond",
-   "kicker": "Mond",
-   "title": "Wer den Mond taufte"
-  },
-  {
-   "key": "hoer-dra",
-   "path": "sterne/hoeren/dra",
-   "kicker": "Drache",
-   "title": "Der Drache und die goldenen Äpfel"
-  },
-  {
-   "key": "hoer-hya",
-   "path": "sterne/hoeren/hya",
-   "kicker": "Wasserschlange",
-   "title": "Die Wasserschlange"
-  },
-  {
-   "key": "hoer-cnc",
-   "path": "sterne/hoeren/cnc",
-   "kicker": "Krebs",
-   "title": "Der Krebs und die Esel"
-  },
-  {
-   "key": "hoer-com",
-   "path": "sterne/hoeren/com",
-   "kicker": "Haar der Berenike",
-   "title": "Das Haar der Königin Berenike"
-  },
-  {
-   "key": "hoer-crv",
-   "path": "sterne/hoeren/crv",
-   "kicker": "Rabe und Becher",
-   "title": "Der Rabe, der log"
-  },
-  {
-   "key": "hoer-cen",
-   "path": "sterne/hoeren/cen",
-   "kicker": "Zentaur und Wolf",
-   "title": "Chiron, der weise Lehrer"
   },
   {
    "key": "hoer-crb",
@@ -224,84 +326,6 @@
    "title": "Das Füllen ohne Geschichte"
   },
   {
-   "key": "hoer-psa",
-   "path": "sterne/hoeren/psa",
-   "kicker": "Südlicher Fisch und Mikroskop",
-   "title": "Der große Fisch im Süden und Lacaille am Kap"
-  },
-  {
-   "key": "hoer-cap",
-   "path": "sterne/hoeren/cap",
-   "kicker": "Steinbock",
-   "title": "Pan springt in den Fluss"
-  },
-  {
-   "key": "hoer-aqr",
-   "path": "sterne/hoeren/aqr",
-   "kicker": "Wassermann",
-   "title": "Ganymed schenkt ein"
-  },
-  {
-   "key": "hoer-psc",
-   "path": "sterne/hoeren/psc",
-   "kicker": "Fische",
-   "title": "Zwei Fische mit einem Band"
-  },
-  {
-   "key": "hoer-ari",
-   "path": "sterne/hoeren/ari",
-   "kicker": "Widder und Dreieck",
-   "title": "Der Widder mit dem goldenen Fell und das Dreieck als Wegweiser"
-  },
-  {
-   "key": "hoer-cet",
-   "path": "sterne/hoeren/cet",
-   "kicker": "Walfisch",
-   "title": "Das Ungeheuer aus dem Meer"
-  },
-  {
-   "key": "hoer-eri",
-   "path": "sterne/hoeren/eri",
-   "kicker": "Eridanus",
-   "title": "Phaethons Fahrt"
-  },
-  {
-   "key": "hoer-lep",
-   "path": "sterne/hoeren/lep",
-   "kicker": "Hase und Grabstichel",
-   "title": "Zu viele Hasen auf Leros und der Grabstichel"
-  },
-  {
-   "key": "hoer-pup",
-   "path": "sterne/hoeren/pup",
-   "kicker": "Achterdeck und Taube",
-   "title": "Die Argo, das Schiff der Helden, und die Taube mit dem Zweig"
-  },
-  {
-   "key": "hoer-cam",
-   "path": "sterne/hoeren/cam",
-   "kicker": "Giraffe",
-   "title": "Ein Kamel mit Leopardenflecken"
-  },
-  {
-   "key": "hoer-lmi",
-   "path": "sterne/hoeren/lmi",
-   "kicker": "Kleiner Löwe und Luchs",
-   "title": "Der Stern ohne Buchstaben und die Luchsaugen"
-  },
-  {
-   "key": "hoer-cvn",
-   "path": "sterne/hoeren/cvn",
-   "kicker": "Jagdhunde",
-   "title": "Ein Lesefehler und zwei Hunde"
-  },
-  {
-   "key": "hoer-ant",
-   "path": "sterne/hoeren/ant",
-   "kicker": "Luftpumpe und Kompass",
-   "title": "Die Luftpumpe und der Kompass"
-  },
-  {
    "key": "hoer-sct",
    "path": "sterne/hoeren/sct",
    "kicker": "Schild",
@@ -318,30 +342,6 @@
    "path": "sterne/hoeren/sued",
    "kicker": "Der ferne Süden",
    "title": "Schiffe fahren nach Süden"
-  },
-  {
-   "key": "hoer-gru",
-   "path": "sterne/hoeren/gru",
-   "kicker": "Kranich und Bildhauer",
-   "title": "Keyser und de Houtman auf dem Weg nach Ostindien und die Werkstatt des Bildhauers"
-  },
-  {
-   "key": "hoer-for",
-   "path": "sterne/hoeren/for",
-   "kicker": "Chemischer Ofen",
-   "title": "Was kocht da?"
-  },
-  {
-   "key": "hoer-lac",
-   "path": "sterne/hoeren/lac",
-   "kicker": "Eidechse",
-   "title": "Die Eidechse zwischen den Felsen"
-  },
-  {
-   "key": "hoer-mon",
-   "path": "sterne/hoeren/mon",
-   "kicker": "Einhorn und Kleiner Hund",
-   "title": "Das Einhorn auf dem Globus und der kleine Hund"
   }
  ]
 }

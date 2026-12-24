@@ -100,6 +100,11 @@
   "host": "fireball.imo.net",
   "keyword": "Report a Fireball"
  },
+ "s/filme": {
+  "url": "https://jrummel.de/sterne/filme/",
+  "host": "jrummel.de",
+  "keyword": "Alle Filme zum Anschauen"
+ },
  "s/globe-night": {
   "url": "https://app.globeatnight.org/",
   "host": "app.globeatnight.org",
@@ -406,8 +411,8 @@
   "keyword": "Gelesen mit einer KI-Stimme"
  },
  "s/ins-loch": {
-  "url": "https://svs.gsfc.nasa.gov/14576/",
-  "host": "svs.gsfc.nasa.gov",
+  "url": "https://science.nasa.gov/svs/nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+  "host": "science.nasa.gov",
   "keyword": "Black Hole Visualization"
  },
  "s/iss": {
@@ -477,8 +482,8 @@
   "keyword": "Daily Moon Guide"
  },
  "s/mondspuren": {
-  "url": "https://svs.gsfc.nasa.gov/10818/",
-  "host": "svs.gsfc.nasa.gov",
+  "url": "https://science.nasa.gov/svs/new-lro-images-offer-sharper-views-of-apollo-12-14-and-17-sites/",
+  "host": "science.nasa.gov",
   "keyword": "Apollo 12, 14, and 17"
  },
  "s/nebra": {
@@ -620,10 +625,5 @@
   "url": "https://jrummel.de/sterne/#bewerten",
   "host": "jrummel.de",
   "keyword": "Das große Buch der Sternbilder"
- },
- "s/filme": {
-  "url": "https://jrummel.de/sterne/filme/",
-  "host": "jrummel.de",
-  "keyword": "Alle Filme zum Anschauen"
  }
 }
