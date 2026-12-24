@@ -620,5 +620,10 @@
   "url": "https://jrummel.de/sterne/#bewerten",
   "host": "jrummel.de",
   "keyword": "Das große Buch der Sternbilder"
+ },
+ "s/filme": {
+  "url": "https://jrummel.de/sterne/filme/",
+  "host": "jrummel.de",
+  "keyword": "Alle Filme zum Anschauen"
  }
 }

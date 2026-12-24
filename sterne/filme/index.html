@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alle Filme zum Anschauen</title>
+<meta name="description" content="Die Filme zum großen Buch der Sternbilder.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0b0f">
+<style>
+@font-face{font-family:Bricolage;src:url(../../bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Instrument;src:url(../../instrument.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--bg:#0a0b0f;--panel:#12141b;--line:#262a36;--ink:#f1eee6;--soft:#a9adba;--blue:#5db4e6;--gold:#f4d27a}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.06rem/1.6 Instrument,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+h1{font-family:Bricolage,system-ui,sans-serif;margin:0;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:4px clamp(16px,3vw,32px);justify-content:space-between;padding-top:26px;font-weight:500}
+nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:currentColor}
+main.wrap>*{max-width:44em}
+.kick{margin:clamp(40px,8vw,80px) 0 .7rem;font-weight:600;color:var(--gold)}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;letter-spacing:-.035em;font-weight:700}
+p{margin:.8rem 0 0;color:#d9d8d3;text-wrap:pretty}
+.lead{font-size:clamp(1.1rem,2vw,1.3rem);line-height:1.45;margin-top:1.4rem;color:var(--ink)}
+.soft{color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:1.8rem}
+.go a{font-weight:600;color:var(--gold)}
+.go a.btn{color:#17140a;background:var(--gold);text-decoration:none;border-radius:12px;padding:10px 18px}
+.go a.btn:hover{background:#f8dd94}
+footer{font-size:.9rem;margin-top:clamp(56px,9vw,110px);border-top:1px solid var(--line);padding:28px 0 40px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:flex-end}
+nav a{white-space:nowrap}
+@media (max-width:560px){.go a.btn{width:100%;text-align:center}}
+.player{margin-top:1.6rem;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,4vw,26px)}
+.player audio{display:block;width:100%}
+.ui{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center}
+.ui[hidden],.merk[hidden],.fehler[hidden]{display:none}
+.play{grid-row:span 2;width:72px;height:72px;border:0;border-radius:50%;background:var(--gold);color:#17140a;display:grid;place-items:center;cursor:pointer;padding:0}
+.play:hover{background:#f8dd94}
+.play svg{width:30px;height:30px;fill:currentColor}
+.seek{width:100%;height:32px;margin:0;accent-color:var(--gold);cursor:pointer;background:transparent}
+.zeit{display:flex;justify-content:space-between;color:var(--soft);font-size:.95rem;font-variant-numeric:tabular-nums}
+.spr{grid-column:1/-1;display:flex;gap:10px;margin-top:10px}
+.spr button{flex:1;min-height:44px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;font-weight:500;cursor:pointer}
+.spr button:hover{border-color:var(--soft)}
+.merk,.fehler{margin-top:14px;color:var(--soft);font-size:.95rem}
+.merk button{background:none;border:0;color:var(--gold);font:inherit;font-weight:600;padding:0;cursor:pointer;text-decoration:underline}
+.weiter{margin-top:1.6rem}
+.weiter a{font-weight:600;color:var(--gold)}
+.liste{list-style:none;padding:0;margin:1.8rem 0 0;border-top:1px solid var(--line)}
+.liste li{border-bottom:1px solid var(--line)}
+.liste a,.liste .off{display:grid;grid-template-columns:1fr auto;gap:0 16px;padding:12px 2px;text-decoration:none}
+.liste a:hover .t{color:var(--gold)}
+.liste .k{font-size:.9rem;color:var(--soft)}
+.liste .t{grid-column:1;font-weight:600;font-size:1.08rem;line-height:1.35}
+.liste .d{grid-column:2;grid-row:1/span 2;align-self:center;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.liste .off .t{color:var(--soft);font-weight:500}
+footer .ki{margin-right:auto}
+.liste li:target{background:var(--panel)}
+.liste li:target .t{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap"><nav><a href="../../">Johannes Rummel</a><a href="../">Das große Buch der Sternbilder</a></nav></div>
+<main class="wrap">
+<p class="kick">Das große Buch der Sternbilder</p>
+<h1>Alle Filme zum Anschauen</h1>
+<p class="lead">Zu vielen Fragen aus dem Buch gibt es einen kurzen Film. Hier stehen sie in der Reihenfolge der Seiten. Nach und nach kommen alle dazu.</p>
+<ol class="liste">
+<li id="film-quiz"><span class="off"><span class="k">Im Buch auf Seite 23</span><span class="t">Wie viele Sternbilder kennst du?</span><span class="d">kommt noch</span></span></li>
+<li id="film-weit"><span class="off"><span class="k">Im Buch auf Seite 68</span><span class="t">Welcher Stern ist weiter weg?</span><span class="d">kommt noch</span></span></li>
+<li id="film-januar"><span class="off"><span class="k">Im Buch auf Seite 123</span><span class="t">Winter im Januar</span><span class="d">kommt noch</span></span></li>
+<li id="film-hoehe"><span class="off"><span class="k">Im Buch auf Seite 128</span><span class="t">Wie hoch steht der Polarstern?</span><span class="d">kommt noch</span></span></li>
+<li id="film-pol"><span class="off"><span class="k">Im Buch auf Seite 131</span><span class="t">Der Polarstern wird abgelöst</span><span class="d">kommt noch</span></span></li>
+<li id="film-steine"><span class="off"><span class="k">Im Buch auf Seite 146</span><span class="t">Wofür war Stonehenge da?</span><span class="d">kommt noch</span></span></li>
+<li id="film-horos"><span class="off"><span class="k">Im Buch auf Seite 164</span><span class="t">Warum Horoskope zu passen scheinen</span><span class="d">kommt noch</span></span></li>
+<li id="film-dunkel"><span class="off"><span class="k">Im Buch auf Seite 171</span><span class="t">Wie viele Sterne siehst du?</span><span class="d">kommt noch</span></span></li>
+<li id="film-andro"><span class="off"><span class="k">Im Buch auf Seite 201</span><span class="t">Andromeda ohne Fernrohr</span><span class="d">kommt noch</span></span></li>
+<li id="film-erde"><span class="off"><span class="k">Im Buch auf Seite 264</span><span class="t">Warum die Erde keine Scheibe ist</span><span class="d">kommt noch</span></span></li>
+<li id="film-messen"><span class="off"><span class="k">Im Buch auf Seite 267</span><span class="t">Eratosthenes misst die Erde</span><span class="d">kommt noch</span></span></li>
+<li id="film-tag"><span class="off"><span class="k">Im Buch auf Seite 272</span><span class="t">Ein Tag für die Erde</span><span class="d">kommt noch</span></span></li>
+<li id="film-flocke"><span class="off"><span class="k">Im Buch auf Seite 286</span><span class="t">Warum hat diese Flocke sechs Arme?</span><span class="d">kommt noch</span></span></li>
+<li id="film-mond"><span class="off"><span class="k">Im Buch auf Seite 306</span><span class="t">Was siehst du im Mond?</span><span class="d">kommt noch</span></span></li>
+<li id="film-wolke"><span class="off"><span class="k">Im Buch auf Seite 391</span><span class="t">Verschluckt diese Wolke eine Galaxie?</span><span class="d">kommt noch</span></span></li>
+<li id="film-rose"><span class="off"><span class="k">Im Buch auf Seite 394</span><span class="t">Eine Rose aus Gas</span><span class="d">kommt noch</span></span></li>
+<li id="film-mitte"><span class="off"><span class="k">Im Buch auf Seite 405</span><span class="t">Wenn die Erde in der Mitte stünde</span><span class="d">kommt noch</span></span></li>
+<li id="film-riese"><span class="off"><span class="k">Im Buch auf Seite 408</span><span class="t">Was wäre, wenn Jupiter unser Mond wäre?</span><span class="d">kommt noch</span></span></li>
+<li id="film-welten"><span class="off"><span class="k">Im Buch auf Seite 411</span><span class="t">Auf anderen Welten stehen</span><span class="d">kommt noch</span></span></li>
+<li id="film-ries"><span class="off"><span class="k">Im Buch auf Seite 458</span><span class="t">Der Krater im Ries</span><span class="d">kommt noch</span></span></li>
+<li id="film-krater"><span class="off"><span class="k">Im Buch auf Seite 461</span><span class="t">Wie groß, wie oft?</span><span class="d">kommt noch</span></span></li>
+<li id="film-fragen"><span class="off"><span class="k">Im Buch auf Seite 538</span><span class="t">Sechs Fragen zur Mondlandung</span><span class="d">kommt noch</span></span></li>
+<li id="film-spuren"><span class="off"><span class="k">Im Buch auf Seite 541</span><span class="t">Spiegel, Steine und Spuren</span><span class="d">kommt noch</span></span></li>
+<li id="film-tempo"><span class="off"><span class="k">Im Buch auf Seite 564</span><span class="t">Schwung von den Planeten</span><span class="d">kommt noch</span></span></li>
+<li id="film-rover"><span class="off"><span class="k">Im Buch auf Seite 570</span><span class="t">Sechs Rover auf dem Mars</span><span class="d">kommt noch</span></span></li>
+<li id="film-segel"><span class="off"><span class="k">Im Buch auf Seite 576</span><span class="t">Wie wir zu den Sternen kämen</span><span class="d">kommt noch</span></span></li>
+<li id="film-orion"><span class="off"><span class="k">Im Buch auf Seite 594</span><span class="t">Wo ist Orion im Sommer?</span><span class="d">kommt noch</span></span></li>
+<li id="film-vogel"><span class="off"><span class="k">Im Buch auf Seite 617</span><span class="t">Siehst du den Vogel in der Milchstraße?</span><span class="d">kommt noch</span></span></li>
+<li id="film-stab"><span class="off"><span class="k">Im Buch auf Seite 647</span><span class="t">Warum an der Apotheke eine Schlange ist</span><span class="d">kommt noch</span></span></li>
+<li id="film-berge"><span class="off"><span class="k">Im Buch auf Seite 682</span><span class="t">Berge im Weltall?</span><span class="d">kommt noch</span></span></li>
+<li id="film-daumen"><span class="off"><span class="k">Im Buch auf Seite 685</span><span class="t">Springt dein Daumen auch?</span><span class="d">kommt noch</span></span></li>
+<li id="film-farbe"><span class="off"><span class="k">Im Buch auf Seite 687</span><span class="t">Rot oder Blau? Wer ist heißer?</span><span class="d">kommt noch</span></span></li>
+<li id="film-gross"><a href="https://youtu.be/lY6YTfLt_gk"><span class="k">Im Buch auf Seite 688</span><span class="t">Wie groß sind Sterne?</span><span class="d">5 Min.</span></a></li>
+<li id="film-kino"><span class="off"><span class="k">Im Buch auf Seite 730</span><span class="t">Ein Schwarzes Loch im Kino</span><span class="d">kommt noch</span></span></li>
+<li id="film-wellen"><span class="off"><span class="k">Im Buch auf Seite 733</span><span class="t">Zwei Schwarze Löcher verschmelzen</span><span class="d">kommt noch</span></span></li>
+<li id="film-flug"><span class="off"><span class="k">Im Buch auf Seite 747</span><span class="t">Wir fliegen mit</span><span class="d">kommt noch</span></span></li>
+<li id="film-korn"><span class="off"><span class="k">Im Buch auf Seite 796</span><span class="t">Was passt hinter ein Sandkorn?</span><span class="d">kommt noch</span></span></li>
+<li id="film-jahr"><span class="off"><span class="k">Im Buch auf Seite 822</span><span class="t">Das Weltall in einem Jahr</span><span class="d">kommt noch</span></span></li>
+<li id="film-ecke"><span class="off"><span class="k">Im Buch auf Seite 839</span><span class="t">Der Eckspiegel auf dem Mond</span><span class="d">kommt noch</span></span></li>
+<li id="film-leiter"><span class="off"><span class="k">Im Buch auf Seite 844</span><span class="t">Passt die Leiter in die Garage?</span><span class="d">kommt noch</span></span></li>
+<li id="film-uhr"><span class="off"><span class="k">Im Buch auf Seite 846</span><span class="t">Die Lichtuhr</span><span class="d">kommt noch</span></span></li>
+<li id="film-namen"><span class="off"><span class="k">Im Buch auf Seite 863</span><span class="t">Wie viele Namen kennst du?</span><span class="d">kommt noch</span></span></li>
+<li id="film-simul"><span class="off"><span class="k">Im Buch auf Seite 878</span><span class="t">Leben wir in einer Simulation?</span><span class="d">kommt noch</span></span></li>
+<li id="film-mars"><span class="off"><span class="k">Im Buch auf Seite 886</span><span class="t">Wem gehört dieses Gesicht?</span><span class="d">kommt noch</span></span></li>
+</ol>
+<p class="go"><a href="../">Zum Buch</a></p>
+</main>
+<footer><div class="wrap"><a href="../../impressum/">Impressum</a><a href="../../datenschutz/">Datenschutz</a><a href="../../">Startseite</a></div></footer>
+</body></html>
