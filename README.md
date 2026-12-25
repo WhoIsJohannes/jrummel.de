@@ -13,7 +13,7 @@ gibt es erst, wenn Goodreads das erschienene Buch aufgenommen hat: dann zeigt
 `sterne/goodreads-<n>` auf `https://www.goodreads.com/book/isbn/<ISBN>` (Goodreads leitet das mit 301 auf die Buchseite
 weiter, solange es das Buch dort gibt; vorher ist es ein 404) oder gleich auf `https://www.goodreads.com/book/show/<id>`.
 
-Auf `sterne/` steht die Warteliste »Sag mir Bescheid, wenn das Buch erscheint«. Das Formular kommt von Brevo, die
+Auf `sterne/` steht die Warteliste »Sag mir Bescheid, wenn man das Buch kaufen kann«. Das Formular kommt von Brevo, die
 Bestätigungsmail führt nach `sterne/danke/`. Das Formular ist als iframe eingebettet, und Brevo meldet seine Höhe nicht.
 Darum hat `.wl-brevo` in `sterne/index.html` eine feste, je Bildschirmbreite gemessene Höhe. Ändert sich das Formular in
 Brevo (Texte, Felder, Farben), muss sie neu gemessen werden, mit `research/marketing/warteliste/tools/brevo_hoehe.py` im
