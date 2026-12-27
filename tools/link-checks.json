@@ -597,9 +597,13 @@
   "keyword": "Das große Buch der Sternbilder"
  },
  "sterne/bewerten-1": {
-  "url": "https://jrummel.de/sterne/#bewerten",
-  "host": "jrummel.de",
-  "keyword": "Das große Buch der Sternbilder"
+  "url": "https://www.amazon.de/review/create-review/?asin=B0HXP34M6Q",
+  "host": "www.amazon.de",
+  "accept_status": [
+   403,
+   429,
+   503
+  ]
  },
  "sterne/bewerten-2": {
   "url": "https://jrummel.de/sterne/#bewerten",
